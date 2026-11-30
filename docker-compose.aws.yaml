@@ -1,0 +1,73 @@
+# Trabalho 3.2: lado AWS (stats + stats_db), com containers.
+# O resto (gateway, books, NATS) roda na Azure (docker-compose.azure.yaml):
+#   - o stats consome os eventos do NATS da Azure, pela internet, com usuário/senha;
+#   - o gateway da Azure chama o stats na porta 9091 (o security group só libera o IP da Azure).
+#
+# Na VM, a pasta fica assim (as imagens chegam por "docker load", sem build aqui):
+#   ~/biblioteca/
+#     docker-compose.aws.yaml
+#     .env                        segredos (nunca commitar)
+#
+# Variáveis do .env deste lado:
+#   STATS_DB_USER, STATS_DB_PASS, STATS_DB_NAME
+#   NATS_USER, NATS_PASS          as mesmas do .env da Azure
+#   JWT_SECRET                    a mesma do .env da Azure (o stats valida o token emitido pelo books)
+#   AZURE_IP                      IP público da VM da Azure
+#
+# Subir: docker compose -f docker-compose.aws.yaml up -d
+
+services:
+  stats-postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${STATS_DB_USER}
+      POSTGRES_PASSWORD: ${STATS_DB_PASS}
+      POSTGRES_DB: ${STATS_DB_NAME}
+    # Sem "ports": o banco só é visível dentro da rede do Compose.
+    volumes:
+      - stats-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+
+  # Roda "goose up" uma vez e termina. O stats só sobe se ele terminar com sucesso.
+  migrate-stats:
+    image: mpl-migrate:3.2
+    environment:
+      GOOSE_DRIVER: postgres
+      GOOSE_DBSTRING: host=stats-postgres user=${STATS_DB_USER} password=${STATS_DB_PASS} dbname=${STATS_DB_NAME} sslmode=disable
+      GOOSE_MIGRATION_DIR: /migrations/stats
+    depends_on:
+      stats-postgres:
+        condition: service_healthy
+
+  stats:
+    image: mpl-stats:3.2
+    # Se o NATS da Azure estiver fora do ar, o stats encerra com erro;
+    # o Docker o sobe de novo até conseguir conectar.
+    restart: unless-stopped
+    ports:
+      - "9091:9091" # o gateway da Azure chama aqui (o security group só libera o IP da Azure)
+    environment:
+      STATS_DBSTRING: host=stats-postgres user=${STATS_DB_USER} password=${STATS_DB_PASS} dbname=${STATS_DB_NAME} sslmode=disable
+      # O NATS está na outra nuvem: a conexão atravessa a internet.
+      NATS_URL: nats://${NATS_USER}:${NATS_PASS}@${AZURE_IP}:4222
+      JWT_SECRET: ${JWT_SECRET}
+    # O /healthz confere o banco e o NATS (da Azure); o wget vem no busybox do alpine.
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "-", "http://localhost:9091/healthz"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    depends_on:
+      stats-postgres:
+        condition: service_healthy
+      migrate-stats:
+        condition: service_completed_successfully
+
+volumes:
+  stats-postgres-data:

@@ -1,0 +1,106 @@
+# Trabalho 3.2: lado AZURE (gateway + books + NATS + books_db), com containers.
+# O stats roda na AWS (docker-compose.aws.yaml) e conversa com este lado:
+#   - pelo NATS (porta 4222, liberada no NSG só para o IP da AWS), com usuário/senha;
+#   - pelo gateway, que repassa /stats para o IP da AWS (gateway/nginx.azure.conf).
+#
+# Na VM, a pasta fica assim (as imagens chegam por "docker load", sem build aqui):
+#   ~/biblioteca/
+#     docker-compose.azure.yaml
+#     .env                        segredos (nunca commitar)
+#     gateway/nginx.azure.conf
+#     web/                        build web do Flutter (flutter build web)
+#
+# Variáveis do .env deste lado:
+#   BOOKS_DB_USER, BOOKS_DB_PASS, BOOKS_DB_NAME
+#   NATS_USER, NATS_PASS          as mesmas no .env da AWS
+#   JWT_SECRET                    a mesma no .env da AWS
+#
+# Subir: docker compose -f docker-compose.azure.yaml up -d
+
+services:
+  books-postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${BOOKS_DB_USER}
+      POSTGRES_PASSWORD: ${BOOKS_DB_PASS}
+      POSTGRES_DB: ${BOOKS_DB_NAME}
+    # Sem "ports": o banco só é visível dentro da rede do Compose.
+    volumes:
+      - books-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+
+  # Roda "goose up" uma vez e termina. O books só sobe se ele terminar com sucesso.
+  migrate-books:
+    image: mpl-migrate:3.2
+    environment:
+      GOOSE_DRIVER: postgres
+      GOOSE_DBSTRING: host=books-postgres user=${BOOKS_DB_USER} password=${BOOKS_DB_PASS} dbname=${BOOKS_DB_NAME} sslmode=disable
+      GOOSE_MIGRATION_DIR: /migrations/books
+    depends_on:
+      books-postgres:
+        condition: service_healthy
+
+  # NATS com JetStream, agora exposto para a AWS.
+  #   -sd /data          guarda o stream no volume (não perde eventos se o container reiniciar)
+  #   --user/--pass      todo cliente precisa autenticar, porque a porta sai para a internet
+  #   -m 8222            monitoramento, usado só pelo healthcheck (não é publicado no host)
+  nats:
+    image: nats:2.10-alpine
+    restart: unless-stopped
+    command: ["-js", "-sd", "/data", "-m", "8222", "--user", "${NATS_USER}", "--pass", "${NATS_PASS}"]
+    ports:
+      - "4222:4222" # o stats da AWS conecta aqui (o NSG só libera o IP da AWS)
+    volumes:
+      - nats-data:/data
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "-", "http://localhost:8222/healthz"]
+      interval: 2s
+      timeout: 3s
+      retries: 15
+
+  books:
+    image: mpl-books:3.2
+    restart: unless-stopped
+    environment:
+      GOOSE_DBSTRING: host=books-postgres user=${BOOKS_DB_USER} password=${BOOKS_DB_PASS} dbname=${BOOKS_DB_NAME} sslmode=disable
+      # Dentro da rede do Compose o NATS é "nats"; usuário e senha vão na URL.
+      NATS_URL: nats://${NATS_USER}:${NATS_PASS}@nats:4222
+      JWT_SECRET: ${JWT_SECRET}
+    # Sem "ports": só o gateway fala com o books.
+    # O /healthz confere o banco e o NATS; o wget vem no busybox do alpine.
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "-", "http://localhost:9090/healthz"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    depends_on:
+      books-postgres:
+        condition: service_healthy
+      migrate-books:
+        condition: service_completed_successfully
+      nats:
+        condition: service_healthy
+
+  # Ponto único de entrada: serve o app web em / e repassa a API.
+  gateway:
+    image: nginx:1.27-alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    volumes:
+      - ./gateway/nginx.azure.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./web:/usr/share/nginx/html:ro
+    depends_on:
+      books:
+        # Só abre a porta 80 depois que o /healthz do books responder 200.
+        condition: service_healthy
+
+volumes:
+  books-postgres-data:
+  nats-data:
