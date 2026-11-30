@@ -164,7 +164,7 @@ docker compose up --build
 | NATS (monitoramento) | http://localhost:8222 |
 | Postgres books / stats | `localhost:5432` / `localhost:5433` |
 
-Para conferir se os serviços subiram, chame `GET /health` em cada um.
+Para conferir se os serviços subiram, chame `GET /healthz` em cada um (confere banco e NATS: 200 ou 503).
 
 **Sem Docker (desenvolvimento)**, com os Postgres e o NATS no ar (por exemplo, `docker compose up books-postgres stats-postgres nats`):
 
@@ -201,7 +201,7 @@ As rotas de `/books` e `/stats` exigem o cabeçalho `Authorization: Bearer <toke
 | <kbd>GET /stats/daily?days=</kbd> | Páginas lidas por dia, veja os [detalhes](#get-daily-detail) |
 | <kbd>GET /stats/monthly?months=</kbd> | Livros concluídos por mês, veja os [detalhes](#get-monthly-detail) |
 | <kbd>GET /stats/streak</kbd> | Sequência atual de dias lendo, veja os [detalhes](#get-streak-detail) |
-| <kbd>GET /health</kbd> | Saúde do serviço (books e stats) |
+| <kbd>GET /healthz</kbd> | Saúde do serviço (books e stats): banco e NATS, 200 ou 503 |
 
 <h3 id="post-register-detail">POST /auth/register</h3>
 

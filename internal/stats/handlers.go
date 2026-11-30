@@ -35,7 +35,7 @@ func NewHandler(service StatsServices) *StatsHandler {
 func (h *StatsHandler) GetStatsStreak(w http.ResponseWriter, r *http.Request) {
 	userID, ok := userctx.FromContext(r.Context())
 	if !ok {
-		slog.Error("Invalid User", "Error:", messages.ErrValidUser.Error(), "user_id", userID.String())
+		slog.Error("Invalid User", "error", messages.ErrValidUser.Error(), "user_id", userID.String())
 		json.WriteError(w, http.StatusInternalServerError, messages.ErrInternalServerError.Error())
 		return
 	}
@@ -67,7 +67,7 @@ func (h *StatsHandler) GetStatsStreak(w http.ResponseWriter, r *http.Request) {
 func (h *StatsHandler) GetStatsMonthly(w http.ResponseWriter, r *http.Request) {
 	userID, ok := userctx.FromContext(r.Context())
 	if !ok {
-		slog.Error("Invalid User", "Error:", messages.ErrValidUser.Error(), "user_id", userID.String())
+		slog.Error("Invalid User", "error", messages.ErrValidUser.Error(), "user_id", userID.String())
 		json.WriteError(w, http.StatusInternalServerError, messages.ErrInternalServerError.Error())
 		return
 	}
@@ -111,7 +111,7 @@ func (h *StatsHandler) GetStatsMonthly(w http.ResponseWriter, r *http.Request) {
 func (h *StatsHandler) GetStatsDaily(w http.ResponseWriter, r *http.Request) {
 	userID, ok := userctx.FromContext(r.Context())
 	if !ok {
-		slog.Error("Invalid User", "Error:", messages.ErrValidUser.Error(), "user_id", userID.String())
+		slog.Error("Invalid User", "error", messages.ErrValidUser.Error(), "user_id", userID.String())
 		json.WriteError(w, http.StatusInternalServerError, messages.ErrInternalServerError.Error())
 		return
 	}

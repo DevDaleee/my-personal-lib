@@ -18,7 +18,7 @@ func (s *svc) publishProgressUpdated(ctx context.Context, evt events.ReadingProg
 
 	_, err = s.js.Publish(ctx, events.SubjectProgressUpdated, data, jetstream.WithMsgID(evt.EventID.String()))
 	if err != nil {
-		slog.Error("cannot publiosh progress event", "erro", err, "event_id", evt.EventID.String())
+		slog.Error("cannot publish progress event", "error", err, "event_id", evt.EventID.String())
 		return
 	}
 

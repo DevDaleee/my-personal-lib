@@ -93,6 +93,13 @@ services:
       JWT_SECRET: ${JWT_SECRET}
       STATS_DBSTRING: host=stats-postgres user=${STATS_DB_USER} password=${STATS_DB_PASS} dbname=${STATS_DB_NAME} sslmode=disable
       NATS_URL: nats://nats:4222
+    # O /healthz confere o banco e o NATS; o wget vem no busybox do alpine.
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "-", "http://localhost:9091/healthz"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
     depends_on:
       nats:
         condition: service_healthy
@@ -114,6 +121,13 @@ services:
       GOOSE_DBSTRING: host=books-postgres user=${BOOKS_DB_USER} password=${BOOKS_DB_PASS} dbname=${BOOKS_DB_NAME} sslmode=disable
       NATS_URL: nats://nats:4222
       JWT_SECRET: ${JWT_SECRET}
+    # O /healthz confere o banco e o NATS; o wget vem no busybox do alpine.
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "-", "http://localhost:9090/healthz"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
     depends_on:
       books-postgres:
         # Só sobe o books depois que o healthcheck do postgres passar...

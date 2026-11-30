@@ -8,6 +8,8 @@ import (
 	"my-personal-lib/internal/events"
 	"my-personal-lib/internal/stats"
 	"os"
+	"os/signal"
+	"syscall"
 	"time"
 	_ "time/tzdata"
 
@@ -26,10 +28,15 @@ import (
 // @name Authorization
 // @description Digite: Bearer <seu token>
 func main() {
-	logger := slog.New(slog.NewTextHandler(os.Stdout, nil))
+	// Logs em JSON: cada linha é um objeto com campos nomeados (time, level, msg, ...),
+	// fácil de filtrar com ferramentas (ex.: jq, CloudWatch, Azure Monitor).
+	logger := slog.New(slog.NewJSONHandler(os.Stdout, nil))
 	slog.SetDefault(logger)
 
-	ctx := context.Background()
+	// ctx é cancelado quando chega SIGINT (Ctrl+C) ou SIGTERM (docker stop,
+	// systemctl stop). É o gatilho do graceful shutdown no api.run.
+	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
+	defer stop()
 	_ = godotenv.Load()
 
 	dsn, err := env.GetRequired("STATS_DBSTRING")
@@ -123,10 +130,15 @@ func main() {
 	api := application{
 		config: cfg,
 		db:     conn,
+		nc:     nc,
 		loc:    loc,
 	}
 
-	if err := api.run(api.mount()); err != nil {
-		slog.Error("Server has failed to start", "error", err)
+	// Ao voltar do run, os defers acima rodam em ordem inversa: para o
+	// consumer (não pega mensagens novas), fecha o NATS e depois o banco.
+	if err := api.run(ctx, api.mount()); err != nil {
+		// Exit 1 avisa o Docker/systemd que foi uma falha (eles reiniciam o serviço).
+		slog.Error("server failed", "error", err)
+		os.Exit(1)
 	}
 }
