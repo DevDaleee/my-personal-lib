@@ -1,0 +1,6 @@
+ALTER SYSTEM
+t
+off
+ALTER SYSTEM
+t
+on

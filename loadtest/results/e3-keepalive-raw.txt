@@ -1,0 +1,76 @@
+### client=loadgen-keepalive scenario=stats vus=1 rep=1 start=16:05:58
+setup ok: loadtest-1796313958824144927@teste.local com 20 livros
+cenario=stats vus=1 duracao=30.0s
+requisicoes=1909 req/s=63.6 erros=0 (0.00%)
+latencia ms: p50=15.5 p95=16.6 p99=28.8 max=96.5
+### client=loadgen-keepalive scenario=stats vus=1 rep=2 start=16:06:34
+setup ok: loadtest-1796313994081799945@teste.local com 20 livros
+cenario=stats vus=1 duracao=30.0s
+requisicoes=2124 req/s=70.8 erros=0 (0.00%)
+latencia ms: p50=13.7 p95=15.6 p99=20.3 max=60.9
+### client=loadgen-keepalive scenario=stats vus=1 rep=3 start=16:07:09
+setup ok: loadtest-1796314029360794834@teste.local com 20 livros
+cenario=stats vus=1 duracao=30.0s
+requisicoes=1947 req/s=64.9 erros=0 (0.00%)
+latencia ms: p50=16.4 p95=16.7 p99=17.2 max=32.6
+### client=loadgen-keepalive scenario=stats vus=10 rep=1 start=16:07:44
+setup ok: loadtest-1796314064631006175@teste.local com 20 livros
+cenario=stats vus=10 duracao=30.0s
+requisicoes=20708 req/s=689.9 erros=0 (0.00%)
+latencia ms: p50=14.8 p95=16.3 p99=19.2 max=69.9
+### client=loadgen-keepalive scenario=stats vus=10 rep=2 start=16:08:19
+setup ok: loadtest-1796314099907671758@teste.local com 20 livros
+cenario=stats vus=10 duracao=30.0s
+requisicoes=20899 req/s=696.3 erros=0 (0.00%)
+latencia ms: p50=14.2 p95=16.2 p99=16.8 max=235.2
+### client=loadgen-keepalive scenario=stats vus=10 rep=3 start=16:08:55
+setup ok: loadtest-1796314135188776202@teste.local com 20 livros
+cenario=stats vus=10 duracao=30.0s
+requisicoes=20987 req/s=699.2 erros=0 (0.00%)
+latencia ms: p50=14.9 p95=16.1 p99=20.0 max=53.0
+### client=loadgen-keepalive scenario=stats vus=50 rep=1 start=16:09:30
+setup ok: loadtest-1796314170465474458@teste.local com 20 livros
+cenario=stats vus=50 duracao=30.0s
+requisicoes=95197 req/s=3171.4 erros=0 (0.00%)
+latencia ms: p50=15.4 p95=20.8 p99=27.6 max=238.9
+### client=loadgen-keepalive scenario=stats vus=50 rep=2 start=16:10:05
+setup ok: loadtest-1796314205775568628@teste.local com 20 livros
+cenario=stats vus=50 duracao=30.0s
+requisicoes=95272 req/s=3174.0 erros=0 (0.00%)
+latencia ms: p50=15.4 p95=20.7 p99=26.2 max=103.2
+### client=loadgen-keepalive scenario=stats vus=50 rep=3 start=16:10:41
+setup ok: loadtest-1796314241082295524@teste.local com 20 livros
+cenario=stats vus=50 duracao=30.0s
+requisicoes=94596 req/s=3151.5 erros=0 (0.00%)
+latencia ms: p50=15.4 p95=21.5 p99=31.8 max=1804.9
+### client=loadgen-keepalive scenario=stats vus=100 rep=1 start=16:11:16
+setup ok: loadtest-1796314276373812818@teste.local com 20 livros
+cenario=stats vus=100 duracao=30.0s
+requisicoes=116594 req/s=3883.5 erros=0 (0.00%)
+latencia ms: p50=24.7 p95=35.9 p99=46.2 max=246.5
+### client=loadgen-keepalive scenario=stats vus=100 rep=2 start=16:11:51
+setup ok: loadtest-1796314311707863719@teste.local com 20 livros
+cenario=stats vus=100 duracao=30.0s
+requisicoes=111022 req/s=3696.7 erros=0 (0.00%)
+latencia ms: p50=24.5 p95=38.3 p99=59.9 max=508.0
+### client=loadgen-keepalive scenario=stats vus=100 rep=3 start=16:12:27
+setup ok: loadtest-1796314347016025174@teste.local com 20 livros
+cenario=stats vus=100 duracao=30.0s
+requisicoes=118350 req/s=3942.1 erros=0 (0.00%)
+latencia ms: p50=24.4 p95=35.0 p99=45.9 max=82.3
+### client=loadgen-keepalive scenario=stats vus=200 rep=1 start=16:13:02
+setup ok: loadtest-1796314382334632838@teste.local com 20 livros
+cenario=stats vus=200 duracao=30.0s
+requisicoes=113012 req/s=3762.1 erros=0 (0.00%)
+latencia ms: p50=50.8 p95=74.9 p99=94.9 max=124.9
+### client=loadgen-keepalive scenario=stats vus=200 rep=2 start=16:13:37
+setup ok: loadtest-1796314417653648949@teste.local com 20 livros
+cenario=stats vus=200 duracao=30.0s
+requisicoes=114081 req/s=3797.1 erros=0 (0.00%)
+latencia ms: p50=48.9 p95=75.1 p99=126.5 max=361.2
+### client=loadgen-keepalive scenario=stats vus=200 rep=3 start=16:14:12
+setup ok: loadtest-1796314452983626874@teste.local com 20 livros
+cenario=stats vus=200 duracao=30.0s
+requisicoes=112545 req/s=3745.8 erros=0 (0.00%)
+latencia ms: p50=51.1 p95=73.3 p99=89.8 max=123.8
+### fim 16:14:48

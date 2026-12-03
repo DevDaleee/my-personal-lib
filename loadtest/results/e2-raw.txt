@@ -1,0 +1,182 @@
+### client=mac books=20 vus=1 rep=1 start=10:03:34
+setup ok: loadtest-1796303014194533000@teste.local com 20 livros
+cenario=progress vus=1 duracao=30.0s
+requisicoes=276 req/s=9.2 erros=0 (0.00%)
+latencia ms: p50=107.1 p95=113.1 p99=143.6 max=187.5
+consistencia: patch_200=276 eventos_no_stats=276 atraso_ate_alcancar=0.1s
+### client=mac books=20 vus=1 rep=2 start=10:04:11
+setup ok: loadtest-1796303051957948000@teste.local com 20 livros
+cenario=progress vus=1 duracao=30.1s
+requisicoes=270 req/s=9.0 erros=0 (0.00%)
+latencia ms: p50=107.1 p95=133.1 p99=209.8 max=284.4
+consistencia: patch_200=270 eventos_no_stats=270 atraso_ate_alcancar=0.1s
+### client=mac books=20 vus=1 rep=3 start=10:04:49
+setup ok: loadtest-1796303089850925000@teste.local com 20 livros
+cenario=progress vus=1 duracao=30.1s
+requisicoes=273 req/s=9.1 erros=0 (0.00%)
+latencia ms: p50=106.9 p95=119.1 p99=175.3 max=196.9
+consistencia: patch_200=273 eventos_no_stats=273 atraso_ate_alcancar=0.1s
+### client=mac books=20 vus=10 rep=1 start=10:05:27
+setup ok: loadtest-1796303127831814000@teste.local com 20 livros
+cenario=progress vus=10 duracao=30.1s
+requisicoes=2713 req/s=90.1 erros=0 (0.00%)
+latencia ms: p50=107.4 p95=119.7 p99=203.7 max=330.7
+consistencia: patch_200=2713 eventos_no_stats=2713 atraso_ate_alcancar=0.1s
+### client=mac books=20 vus=10 rep=2 start=10:06:05
+setup ok: loadtest-1796303165666782000@teste.local com 20 livros
+cenario=progress vus=10 duracao=30.1s
+requisicoes=2759 req/s=91.6 erros=0 (0.00%)
+latencia ms: p50=107.0 p95=117.9 p99=148.1 max=226.9
+consistencia: patch_200=2759 eventos_no_stats=2759 atraso_ate_alcancar=0.1s
+### client=mac books=20 vus=10 rep=3 start=10:06:43
+setup ok: loadtest-1796303203532874000@teste.local com 20 livros
+cenario=progress vus=10 duracao=30.1s
+requisicoes=2776 req/s=92.2 erros=0 (0.00%)
+latencia ms: p50=107.1 p95=112.2 p99=129.6 max=223.4
+consistencia: patch_200=2776 eventos_no_stats=2776 atraso_ate_alcancar=0.1s
+### client=mac books=20 vus=50 rep=1 start=10:07:21
+setup ok: loadtest-1796303241390456000@teste.local com 20 livros
+cenario=progress vus=50 duracao=30.1s
+requisicoes=13604 req/s=451.9 erros=0 (0.00%)
+latencia ms: p50=108.5 p95=118.2 p99=152.6 max=258.9
+consistencia: patch_200=13604 eventos_no_stats=13604 atraso_ate_alcancar=0.1s
+### client=mac books=20 vus=50 rep=2 start=10:07:59
+setup ok: loadtest-1796303279243710000@teste.local com 20 livros
+cenario=progress vus=50 duracao=30.1s
+requisicoes=13480 req/s=447.8 erros=0 (0.00%)
+latencia ms: p50=108.0 p95=126.2 p99=165.2 max=659.7
+consistencia: patch_200=13480 eventos_no_stats=13480 atraso_ate_alcancar=0.1s
+### client=mac books=20 vus=50 rep=3 start=10:08:37
+setup ok: loadtest-1796303318005918000@teste.local com 20 livros
+cenario=progress vus=50 duracao=30.1s
+requisicoes=13659 req/s=453.7 erros=0 (0.00%)
+latencia ms: p50=108.2 p95=115.8 p99=158.9 max=265.9
+consistencia: patch_200=13659 eventos_no_stats=13659 atraso_ate_alcancar=0.1s
+### client=mac books=20 vus=100 rep=1 start=10:09:15
+setup ok: loadtest-1796303355853634000@teste.local com 20 livros
+cenario=progress vus=100 duracao=30.1s
+requisicoes=23091 req/s=766.9 erros=0 (0.00%)
+latencia ms: p50=115.1 p95=217.7 p99=281.5 max=415.6
+consistencia: patch_200=23091 eventos_no_stats=23091 atraso_ate_alcancar=11.8s
+### client=mac books=20 vus=100 rep=2 start=10:10:05
+setup ok: loadtest-1796303405341281000@teste.local com 20 livros
+cenario=progress vus=100 duracao=30.1s
+requisicoes=24897 req/s=826.8 erros=0 (0.00%)
+latencia ms: p50=113.6 p95=157.6 p99=222.5 max=313.4
+consistencia: patch_200=24897 eventos_no_stats=24897 atraso_ate_alcancar=14.8s
+### client=mac books=20 vus=100 rep=3 start=10:10:57
+setup ok: loadtest-1796303457919922000@teste.local com 20 livros
+cenario=progress vus=100 duracao=30.1s
+requisicoes=22714 req/s=754.4 erros=0 (0.00%)
+latencia ms: p50=117.2 p95=217.3 p99=306.4 max=621.7
+consistencia: patch_200=22714 eventos_no_stats=22714 atraso_ate_alcancar=12.4s
+### client=mac books=20 vus=200 rep=1 start=10:11:48
+setup ok: loadtest-1796303508188141000@teste.local com 20 livros
+cenario=progress vus=200 duracao=30.4s
+requisicoes=22954 req/s=755.6 erros=0 (0.00%)
+latencia ms: p50=241.1 p95=402.1 p99=478.8 max=552.9
+consistencia: patch_200=22954 eventos_no_stats=22954 atraso_ate_alcancar=13.8s
+### client=mac books=20 vus=200 rep=2 start=10:12:40
+setup ok: loadtest-1796303560090920000@teste.local com 20 livros
+cenario=progress vus=200 duracao=30.2s
+requisicoes=24806 req/s=821.0 erros=0 (0.00%)
+latencia ms: p50=224.8 p95=367.3 p99=451.2 max=551.7
+consistencia: patch_200=24806 eventos_no_stats=24806 atraso_ate_alcancar=16.3s
+### client=mac books=20 vus=200 rep=3 start=10:13:34
+setup ok: loadtest-1796303614331306000@teste.local com 20 livros
+cenario=progress vus=200 duracao=30.2s
+requisicoes=24057 req/s=796.1 erros=0 (0.00%)
+latencia ms: p50=233.3 p95=379.0 p99=478.5 max=569.8
+consistencia: patch_200=24057 eventos_no_stats=24057 atraso_ate_alcancar=15.0s
+### client=mac books=1 vus=1 rep=1 start=10:14:27
+setup ok: loadtest-1796303667171289000@teste.local com 20 livros
+cenario=progress vus=1 duracao=30.1s
+requisicoes=270 req/s=9.0 erros=0 (0.00%)
+latencia ms: p50=107.8 p95=121.4 p99=164.2 max=369.5
+consistencia: patch_200=270 eventos_no_stats=270 atraso_ate_alcancar=0.1s
+### client=mac books=1 vus=1 rep=2 start=10:15:05
+setup ok: loadtest-1796303705072859000@teste.local com 20 livros
+cenario=progress vus=1 duracao=30.0s
+requisicoes=274 req/s=9.1 erros=0 (0.00%)
+latencia ms: p50=107.6 p95=110.8 p99=122.1 max=440.6
+consistencia: patch_200=274 eventos_no_stats=274 atraso_ate_alcancar=0.1s
+### client=mac books=1 vus=1 rep=3 start=10:15:42
+setup ok: loadtest-1796303742857270000@teste.local com 20 livros
+cenario=progress vus=1 duracao=30.0s
+requisicoes=276 req/s=9.2 erros=0 (0.00%)
+latencia ms: p50=106.6 p95=115.7 p99=161.0 max=177.2
+consistencia: patch_200=276 eventos_no_stats=276 atraso_ate_alcancar=0.1s
+### client=mac books=1 vus=10 rep=1 start=10:16:20
+setup ok: loadtest-1796303780672766000@teste.local com 20 livros
+cenario=progress vus=10 duracao=30.0s
+requisicoes=2558 req/s=85.2 erros=0 (0.00%)
+latencia ms: p50=108.7 p95=178.2 p99=266.8 max=470.5
+consistencia: patch_200=2558 eventos_no_stats=2558 atraso_ate_alcancar=0.1s
+### client=mac books=1 vus=10 rep=2 start=10:16:58
+setup ok: loadtest-1796303818596231000@teste.local com 20 livros
+cenario=progress vus=10 duracao=30.1s
+requisicoes=2585 req/s=85.9 erros=0 (0.00%)
+latencia ms: p50=110.2 p95=151.1 p99=246.6 max=308.9
+consistencia: patch_200=2585 eventos_no_stats=2585 atraso_ate_alcancar=0.1s
+### client=mac books=1 vus=10 rep=3 start=10:17:36
+setup ok: loadtest-1796303856568844000@teste.local com 20 livros
+cenario=progress vus=10 duracao=30.1s
+requisicoes=2701 req/s=89.7 erros=0 (0.00%)
+latencia ms: p50=107.6 p95=121.7 p99=214.8 max=360.8
+consistencia: patch_200=2701 eventos_no_stats=2701 atraso_ate_alcancar=0.1s
+### client=mac books=1 vus=50 rep=1 start=10:18:14
+setup ok: loadtest-1796303894588114000@teste.local com 20 livros
+cenario=progress vus=50 duracao=30.1s
+requisicoes=11988 req/s=398.2 erros=0 (0.00%)
+latencia ms: p50=117.8 p95=184.3 p99=247.2 max=417.8
+consistencia: patch_200=11988 eventos_no_stats=11988 atraso_ate_alcancar=0.1s
+### client=mac books=1 vus=50 rep=2 start=10:18:52
+setup ok: loadtest-1796303932448397000@teste.local com 20 livros
+cenario=progress vus=50 duracao=30.1s
+requisicoes=11017 req/s=365.7 erros=0 (0.00%)
+latencia ms: p50=117.7 p95=248.5 p99=447.7 max=673.8
+consistencia: patch_200=11017 eventos_no_stats=11017 atraso_ate_alcancar=0.1s
+### client=mac books=1 vus=50 rep=3 start=10:19:30
+setup ok: loadtest-1796303970550750000@teste.local com 20 livros
+cenario=progress vus=50 duracao=30.1s
+requisicoes=11965 req/s=397.2 erros=0 (0.00%)
+latencia ms: p50=115.4 p95=190.2 p99=320.6 max=362.4
+consistencia: patch_200=11965 eventos_no_stats=11965 atraso_ate_alcancar=1.1s
+### client=mac books=1 vus=100 rep=1 start=10:20:09
+setup ok: loadtest-1796304009495265000@teste.local com 20 livros
+cenario=progress vus=100 duracao=30.3s
+requisicoes=11417 req/s=377.3 erros=0 (0.00%)
+latencia ms: p50=243.8 p95=375.9 p99=522.2 max=884.6
+consistencia: patch_200=11417 eventos_no_stats=11417 atraso_ate_alcancar=0.1s
+### client=mac books=1 vus=100 rep=2 start=10:20:47
+setup ok: loadtest-1796304047624965000@teste.local com 20 livros
+cenario=progress vus=100 duracao=30.2s
+requisicoes=11894 req/s=393.3 erros=0 (0.00%)
+latencia ms: p50=245.2 p95=315.9 p99=381.8 max=465.5
+consistencia: patch_200=11894 eventos_no_stats=11894 atraso_ate_alcancar=0.1s
+### client=mac books=1 vus=100 rep=3 start=10:21:25
+setup ok: loadtest-1796304085691742000@teste.local com 20 livros
+cenario=progress vus=100 duracao=30.9s
+requisicoes=5763 req/s=186.6 erros=0 (0.00%)
+latencia ms: p50=293.7 p95=950.8 p99=1157.7 max=1203.9
+consistencia: patch_200=5763 eventos_no_stats=5763 atraso_ate_alcancar=0.1s
+### client=mac books=1 vus=200 rep=1 start=10:22:04
+setup ok: loadtest-1796304124430340000@teste.local com 20 livros
+cenario=progress vus=200 duracao=30.6s
+requisicoes=5895 req/s=192.8 erros=0 (0.00%)
+latencia ms: p50=658.3 p95=1819.1 p99=1951.2 max=2010.8
+consistencia: patch_200=5895 eventos_no_stats=5895 atraso_ate_alcancar=0.1s
+### client=mac books=1 vus=200 rep=2 start=10:22:42
+setup ok: loadtest-1796304162768755000@teste.local com 20 livros
+cenario=progress vus=200 duracao=31.8s
+requisicoes=6972 req/s=219.5 erros=0 (0.00%)
+latencia ms: p50=505.9 p95=1823.9 p99=1851.5 max=1964.6
+consistencia: patch_200=6972 eventos_no_stats=6972 atraso_ate_alcancar=0.1s
+### client=mac books=1 vus=200 rep=3 start=10:23:22
+setup ok: loadtest-1796304202375660000@teste.local com 20 livros
+cenario=progress vus=200 duracao=30.5s
+requisicoes=10805 req/s=353.9 erros=0 (0.00%)
+latencia ms: p50=495.4 p95=880.0 p99=1796.0 max=1892.5
+consistencia: patch_200=10805 eventos_no_stats=10805 atraso_ate_alcancar=0.1s
+### fim 10:24:00
+bash: line 1: /home/azureuser/run-e2.sh: No such file or directory

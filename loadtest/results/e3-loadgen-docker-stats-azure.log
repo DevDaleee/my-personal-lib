@@ -1,0 +1,1326 @@
+15:15:30
+biblioteca-gateway-1 cpu=0.00% mem=5.16MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.97MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.15% mem=76.07MiB / 3.815GiB
+15:15:32
+biblioteca-gateway-1 cpu=0.00% mem=5.16MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=14.25MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.99% mem=76MiB / 3.815GiB
+15:15:34
+biblioteca-gateway-1 cpu=1.10% mem=5.355MiB / 3.815GiB
+biblioteca-books-1 cpu=0.01% mem=13.78MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.01% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.00% mem=84.32MiB / 3.815GiB
+15:15:36
+biblioteca-gateway-1 cpu=1.19% mem=5.355MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.78MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.01% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.01% mem=84.34MiB / 3.815GiB
+15:15:38
+biblioteca-gateway-1 cpu=1.19% mem=5.48MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.66MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.01% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.01% mem=84.2MiB / 3.815GiB
+15:15:40
+biblioteca-gateway-1 cpu=1.01% mem=5.668MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.66MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.01% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.96% mem=84.23MiB / 3.815GiB
+15:15:42
+biblioteca-gateway-1 cpu=0.90% mem=5.449MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.95MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.01% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.98% mem=84.24MiB / 3.815GiB
+15:15:44
+biblioteca-gateway-1 cpu=0.91% mem=5.348MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.76MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.32% mem=205.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.94% mem=84.31MiB / 3.815GiB
+15:15:46
+biblioteca-gateway-1 cpu=0.96% mem=5.43MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.76MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.93% mem=84.38MiB / 3.815GiB
+15:15:48
+biblioteca-gateway-1 cpu=0.94% mem=5.305MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.66MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.95% mem=84.25MiB / 3.815GiB
+15:15:50
+biblioteca-gateway-1 cpu=0.93% mem=5.406MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.66MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.92% mem=84.48MiB / 3.815GiB
+15:15:52
+biblioteca-gateway-1 cpu=0.92% mem=5.559MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.93MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.12% mem=84.38MiB / 3.815GiB
+15:15:54
+biblioteca-gateway-1 cpu=0.89% mem=5.211MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.66MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.02% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.00% mem=84.42MiB / 3.815GiB
+15:15:56
+biblioteca-gateway-1 cpu=0.96% mem=5.395MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.66MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.01% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.96% mem=84.45MiB / 3.815GiB
+15:15:58
+biblioteca-gateway-1 cpu=0.88% mem=5.078MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.66MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.01% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.99% mem=84.44MiB / 3.815GiB
+15:16:00
+biblioteca-gateway-1 cpu=0.90% mem=5.203MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.66MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.01% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.03% mem=84.29MiB / 3.815GiB
+15:16:02
+biblioteca-gateway-1 cpu=0.97% mem=4.996MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.99MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.01% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.97% mem=84.41MiB / 3.815GiB
+15:16:04
+biblioteca-gateway-1 cpu=0.00% mem=4.969MiB / 3.815GiB
+biblioteca-books-1 cpu=0.06% mem=13.99MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=1.79% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.99% mem=84.49MiB / 3.815GiB
+15:16:06
+biblioteca-gateway-1 cpu=0.00% mem=4.836MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.99MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.07% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.00% mem=84.53MiB / 3.815GiB
+15:16:08
+biblioteca-gateway-1 cpu=1.29% mem=5.07MiB / 3.815GiB
+biblioteca-books-1 cpu=14.16% mem=13.88MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=1.76% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.72% mem=84.67MiB / 3.815GiB
+15:16:10
+biblioteca-gateway-1 cpu=0.98% mem=4.996MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.88MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.07% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.00% mem=84.44MiB / 3.815GiB
+15:16:12
+biblioteca-gateway-1 cpu=0.96% mem=5.059MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.98MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.93% mem=84.8MiB / 3.815GiB
+15:16:14
+biblioteca-gateway-1 cpu=0.87% mem=5.109MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.63MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.99% mem=84.62MiB / 3.815GiB
+15:16:16
+biblioteca-gateway-1 cpu=1.06% mem=5.062MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.63MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.97% mem=84.67MiB / 3.815GiB
+15:16:18
+biblioteca-gateway-1 cpu=0.87% mem=5.273MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.63MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.09% mem=84.58MiB / 3.815GiB
+15:16:20
+biblioteca-gateway-1 cpu=1.08% mem=4.898MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.63MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.07% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.96% mem=84.61MiB / 3.815GiB
+15:16:22
+biblioteca-gateway-1 cpu=0.89% mem=4.965MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.94MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.08% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.97% mem=84.54MiB / 3.815GiB
+15:16:24
+biblioteca-gateway-1 cpu=0.88% mem=5.051MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.79MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.49% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.92% mem=84.75MiB / 3.815GiB
+15:16:26
+biblioteca-gateway-1 cpu=1.05% mem=5.012MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.63MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.07% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.50% mem=84.76MiB / 3.815GiB
+15:16:28
+biblioteca-gateway-1 cpu=0.97% mem=5.012MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.63MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.07% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.92% mem=84.7MiB / 3.815GiB
+15:16:30
+biblioteca-gateway-1 cpu=0.87% mem=4.977MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.63MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.92% mem=84.66MiB / 3.815GiB
+15:16:32
+biblioteca-gateway-1 cpu=0.88% mem=5.004MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.84MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.68% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.99% mem=84.52MiB / 3.815GiB
+15:16:34
+biblioteca-gateway-1 cpu=0.98% mem=4.895MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.84MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.48% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.92% mem=84.55MiB / 3.815GiB
+15:16:36
+biblioteca-gateway-1 cpu=0.90% mem=5.078MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.84MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.54% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.93% mem=84.62MiB / 3.815GiB
+15:16:38
+biblioteca-gateway-1 cpu=0.38% mem=4.93MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.63MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.46% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.59% mem=86.11MiB / 3.815GiB
+15:16:40
+biblioteca-gateway-1 cpu=0.00% mem=4.887MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.63MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.53% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=84.7MiB / 3.815GiB
+15:16:42
+biblioteca-gateway-1 cpu=0.00% mem=4.887MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.93MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.63% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=84.69MiB / 3.815GiB
+15:16:44
+biblioteca-gateway-1 cpu=0.83% mem=5.059MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.96MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.09% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=84.82MiB / 3.815GiB
+15:16:46
+biblioteca-gateway-1 cpu=0.90% mem=5.285MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.75MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.58% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.11% mem=84.85MiB / 3.815GiB
+15:16:48
+biblioteca-gateway-1 cpu=1.06% mem=4.973MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.63MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.68% mem=203.8MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=84.92MiB / 3.815GiB
+15:16:50
+biblioteca-gateway-1 cpu=0.84% mem=5.18MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.63MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.57% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.10% mem=85.01MiB / 3.815GiB
+15:16:52
+biblioteca-gateway-1 cpu=0.89% mem=5.152MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.93MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.55% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.13% mem=84.7MiB / 3.815GiB
+15:16:54
+biblioteca-gateway-1 cpu=0.87% mem=5.102MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.63MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.51% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.10% mem=84.98MiB / 3.815GiB
+15:16:56
+biblioteca-gateway-1 cpu=0.83% mem=4.969MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.63MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.60% mem=204.4MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.19% mem=85.14MiB / 3.815GiB
+15:16:58
+biblioteca-gateway-1 cpu=0.83% mem=5.086MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.63MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.57% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.53% mem=78.12MiB / 3.815GiB
+15:17:00
+biblioteca-gateway-1 cpu=0.98% mem=5.23MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.63MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.60% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.23% mem=78.04MiB / 3.815GiB
+15:17:02
+biblioteca-gateway-1 cpu=0.86% mem=5.059MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.94MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.50% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.22% mem=77.93MiB / 3.815GiB
+15:17:04
+biblioteca-gateway-1 cpu=0.86% mem=5.152MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.82MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.96% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.22% mem=78.29MiB / 3.815GiB
+15:17:06
+biblioteca-gateway-1 cpu=0.87% mem=5.008MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.82MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.61% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.15% mem=78.36MiB / 3.815GiB
+15:17:08
+biblioteca-gateway-1 cpu=0.98% mem=5.074MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.63MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.68% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=78.31MiB / 3.815GiB
+15:17:11
+biblioteca-gateway-1 cpu=0.89% mem=5.07MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.63MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.54% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.10% mem=78.14MiB / 3.815GiB
+15:17:13
+biblioteca-gateway-1 cpu=0.83% mem=4.996MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.93MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.54% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.10% mem=78.18MiB / 3.815GiB
+15:17:15
+biblioteca-gateway-1 cpu=0.00% mem=5.039MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.63MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.56% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=78.2MiB / 3.815GiB
+15:17:17
+biblioteca-gateway-1 cpu=0.00% mem=5.039MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.63MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.55% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=77.98MiB / 3.815GiB
+15:17:19
+biblioteca-gateway-1 cpu=2.44% mem=5.492MiB / 3.815GiB
+biblioteca-books-1 cpu=14.83% mem=13.5MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=4.41% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.86% mem=78.32MiB / 3.815GiB
+15:17:21
+biblioteca-gateway-1 cpu=5.87% mem=5.477MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.64% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.10% mem=78.2MiB / 3.815GiB
+15:17:23
+biblioteca-gateway-1 cpu=5.70% mem=5.617MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.59MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.69% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.09% mem=78.19MiB / 3.815GiB
+15:17:25
+biblioteca-gateway-1 cpu=6.09% mem=5.707MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.41MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.17% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=78.11MiB / 3.815GiB
+15:17:27
+biblioteca-gateway-1 cpu=5.98% mem=5.762MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.74% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.11% mem=78.37MiB / 3.815GiB
+15:17:29
+biblioteca-gateway-1 cpu=5.75% mem=6.004MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.72% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=78.36MiB / 3.815GiB
+15:17:31
+biblioteca-gateway-1 cpu=5.73% mem=5.762MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.69% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.10% mem=78.05MiB / 3.815GiB
+15:17:33
+biblioteca-gateway-1 cpu=5.63% mem=6.121MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.45MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.58% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.14% mem=78.09MiB / 3.815GiB
+15:17:35
+biblioteca-gateway-1 cpu=5.72% mem=6.309MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.45MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.71% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.11% mem=78.12MiB / 3.815GiB
+15:17:37
+biblioteca-gateway-1 cpu=6.03% mem=6.352MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.45MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.76% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.10% mem=78.17MiB / 3.815GiB
+15:17:39
+biblioteca-gateway-1 cpu=5.75% mem=6.691MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.70% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.15% mem=78.24MiB / 3.815GiB
+15:17:41
+biblioteca-gateway-1 cpu=6.07% mem=6.379MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.66% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.17% mem=78.26MiB / 3.815GiB
+15:17:43
+biblioteca-gateway-1 cpu=5.91% mem=6.512MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.38MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.72% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.11% mem=78.43MiB / 3.815GiB
+15:17:45
+biblioteca-gateway-1 cpu=6.07% mem=6.809MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.38MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.12% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.11% mem=78.21MiB / 3.815GiB
+15:17:47
+biblioteca-gateway-1 cpu=5.69% mem=7.133MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.38MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.68% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=78.37MiB / 3.815GiB
+15:17:49
+biblioteca-gateway-1 cpu=3.27% mem=6.516MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=1.83% mem=204.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.13% mem=78.23MiB / 3.815GiB
+15:17:51
+biblioteca-gateway-1 cpu=0.00% mem=6.484MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.08% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.14% mem=78.36MiB / 3.815GiB
+15:17:53
+biblioteca-gateway-1 cpu=0.00% mem=6.477MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.44MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.08% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.13% mem=78.44MiB / 3.815GiB
+15:17:55
+biblioteca-gateway-1 cpu=6.54% mem=7.117MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.55MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.22% mem=78.25MiB / 3.815GiB
+15:17:57
+biblioteca-gateway-1 cpu=6.29% mem=7.195MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.07% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=78.22MiB / 3.815GiB
+15:17:59
+biblioteca-gateway-1 cpu=6.29% mem=7.207MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.07% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.13% mem=78.25MiB / 3.815GiB
+15:18:01
+biblioteca-gateway-1 cpu=4.08% mem=7.543MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.10% mem=78.34MiB / 3.815GiB
+15:18:03
+biblioteca-gateway-1 cpu=6.45% mem=7.5MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.53MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.16% mem=78.4MiB / 3.815GiB
+15:18:05
+biblioteca-gateway-1 cpu=6.42% mem=7.672MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.53MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.48% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.11% mem=78.22MiB / 3.815GiB
+15:18:07
+biblioteca-gateway-1 cpu=6.38% mem=7.609MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.07% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.10% mem=78.27MiB / 3.815GiB
+15:18:09
+biblioteca-gateway-1 cpu=6.32% mem=7.785MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.07% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.14% mem=78.3MiB / 3.815GiB
+15:18:11
+biblioteca-gateway-1 cpu=6.50% mem=7.91MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.14% mem=78.38MiB / 3.815GiB
+15:18:13
+biblioteca-gateway-1 cpu=6.25% mem=8.078MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.27MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.09% mem=78.53MiB / 3.815GiB
+15:18:15
+biblioteca-gateway-1 cpu=7.19% mem=8.102MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.27MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.85% mem=78.32MiB / 3.815GiB
+15:18:17
+biblioteca-gateway-1 cpu=6.46% mem=8.164MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.27MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.05% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.14% mem=78.43MiB / 3.815GiB
+15:18:19
+biblioteca-gateway-1 cpu=6.54% mem=8.312MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.13% mem=78.45MiB / 3.815GiB
+15:18:21
+biblioteca-gateway-1 cpu=6.79% mem=8.301MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.11% mem=78.24MiB / 3.815GiB
+15:18:23
+biblioteca-gateway-1 cpu=6.31% mem=8.375MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.3MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.07% mem=78.24MiB / 3.815GiB
+15:18:25
+biblioteca-gateway-1 cpu=0.00% mem=7.82MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.29MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.63% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.97% mem=78.43MiB / 3.815GiB
+15:18:27
+biblioteca-gateway-1 cpu=0.00% mem=7.82MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.07% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.95% mem=78.46MiB / 3.815GiB
+15:18:29
+biblioteca-gateway-1 cpu=1.03% mem=8.051MiB / 3.815GiB
+biblioteca-books-1 cpu=14.16% mem=13.51MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=1.59% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.59% mem=78.61MiB / 3.815GiB
+15:18:31
+biblioteca-gateway-1 cpu=5.83% mem=7.816MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.03% mem=78.18MiB / 3.815GiB
+15:18:33
+biblioteca-gateway-1 cpu=5.80% mem=8.125MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.54MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.12% mem=78.46MiB / 3.815GiB
+15:18:35
+biblioteca-gateway-1 cpu=6.22% mem=8.07MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.51MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.07% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.21% mem=78.38MiB / 3.815GiB
+15:18:37
+biblioteca-gateway-1 cpu=5.73% mem=8.051MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.07% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.16% mem=78.27MiB / 3.815GiB
+15:18:39
+biblioteca-gateway-1 cpu=5.84% mem=7.801MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.07% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.20% mem=78.54MiB / 3.815GiB
+15:18:41
+biblioteca-gateway-1 cpu=5.83% mem=8.07MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.05% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.19% mem=78.39MiB / 3.815GiB
+15:18:43
+biblioteca-gateway-1 cpu=5.82% mem=8.027MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.59MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.05% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.10% mem=78.42MiB / 3.815GiB
+15:18:45
+biblioteca-gateway-1 cpu=6.03% mem=7.926MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.07% mem=78.35MiB / 3.815GiB
+15:18:47
+biblioteca-gateway-1 cpu=5.73% mem=7.938MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.05% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.16% mem=78.14MiB / 3.815GiB
+15:18:49
+biblioteca-gateway-1 cpu=5.87% mem=7.969MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.09% mem=78.41MiB / 3.815GiB
+15:18:51
+biblioteca-gateway-1 cpu=5.78% mem=7.844MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.05% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.06% mem=78.44MiB / 3.815GiB
+15:18:53
+biblioteca-gateway-1 cpu=5.96% mem=8.02MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.09% mem=78.5MiB / 3.815GiB
+15:18:55
+biblioteca-gateway-1 cpu=5.89% mem=8.285MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.06% mem=78.31MiB / 3.815GiB
+15:18:57
+biblioteca-gateway-1 cpu=6.48% mem=8.41MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.03% mem=78.45MiB / 3.815GiB
+15:18:59
+biblioteca-gateway-1 cpu=4.60% mem=7.973MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.07% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.03% mem=65.34MiB / 3.815GiB
+15:19:01
+biblioteca-gateway-1 cpu=0.00% mem=7.949MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.08% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.94% mem=65.67MiB / 3.815GiB
+15:19:03
+biblioteca-gateway-1 cpu=0.00% mem=7.723MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.67MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.08% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.02% mem=65.49MiB / 3.815GiB
+15:19:05
+biblioteca-gateway-1 cpu=26.36% mem=9.348MiB / 3.815GiB
+biblioteca-books-1 cpu=1.63% mem=13.62MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.24% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=3.37% mem=65.53MiB / 3.815GiB
+15:19:07
+biblioteca-gateway-1 cpu=28.31% mem=9.75MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.50% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.65% mem=65.44MiB / 3.815GiB
+15:19:09
+biblioteca-gateway-1 cpu=173.13% mem=9.648MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.15% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.33% mem=65.66MiB / 3.815GiB
+15:19:11
+biblioteca-gateway-1 cpu=74.67% mem=9.812MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.39% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.44% mem=65.5MiB / 3.815GiB
+15:19:13
+biblioteca-gateway-1 cpu=178.59% mem=9.652MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.42MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.29% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.31% mem=65.52MiB / 3.815GiB
+15:19:15
+biblioteca-gateway-1 cpu=64.05% mem=10.01MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.41% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.62% mem=65.45MiB / 3.815GiB
+15:19:17
+biblioteca-gateway-1 cpu=179.57% mem=9.812MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.18% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.32% mem=65.67MiB / 3.815GiB
+15:19:19
+biblioteca-gateway-1 cpu=64.82% mem=9.934MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.42% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.56% mem=65.52MiB / 3.815GiB
+15:19:21
+biblioteca-gateway-1 cpu=182.30% mem=9.988MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.23% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.42% mem=65.42MiB / 3.815GiB
+15:19:23
+biblioteca-gateway-1 cpu=60.13% mem=9.812MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.54MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.25% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.56% mem=65.41MiB / 3.815GiB
+15:19:25
+biblioteca-gateway-1 cpu=179.57% mem=9.918MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.31% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.28% mem=65.52MiB / 3.815GiB
+15:19:27
+biblioteca-gateway-1 cpu=134.99% mem=9.805MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.22% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.44% mem=65.5MiB / 3.815GiB
+15:19:29
+biblioteca-gateway-1 cpu=180.64% mem=9.91MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.30% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.73% mem=67.25MiB / 3.815GiB
+15:19:31
+biblioteca-gateway-1 cpu=122.84% mem=9.91MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.26MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.24% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.13% mem=65.47MiB / 3.815GiB
+15:19:33
+biblioteca-gateway-1 cpu=185.53% mem=9.836MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.32MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.16% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=65.32MiB / 3.815GiB
+15:19:35
+biblioteca-gateway-1 cpu=0.00% mem=8.297MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.25MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.63% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.15% mem=65.55MiB / 3.815GiB
+15:19:37
+biblioteca-gateway-1 cpu=0.00% mem=8.176MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.25MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.55% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.13% mem=65.63MiB / 3.815GiB
+15:19:40
+biblioteca-gateway-1 cpu=0.49% mem=8.254MiB / 3.815GiB
+biblioteca-books-1 cpu=12.65% mem=13.48MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.08% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=65.25MiB / 3.815GiB
+15:19:42
+biblioteca-gateway-1 cpu=58.20% mem=9.836MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.48MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.48% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.16% mem=65.52MiB / 3.815GiB
+15:19:44
+biblioteca-gateway-1 cpu=89.03% mem=9.848MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.25MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.20% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.16% mem=65.37MiB / 3.815GiB
+15:19:46
+biblioteca-gateway-1 cpu=185.24% mem=9.84MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.25MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.11% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.11% mem=65.42MiB / 3.815GiB
+15:19:48
+biblioteca-gateway-1 cpu=102.82% mem=9.785MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.25MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.22% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=65.52MiB / 3.815GiB
+15:19:50
+biblioteca-gateway-1 cpu=183.16% mem=9.934MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.25MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.26% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.11% mem=65.33MiB / 3.815GiB
+15:19:52
+biblioteca-gateway-1 cpu=109.78% mem=9.898MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.25MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.39% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.15% mem=65.59MiB / 3.815GiB
+15:19:54
+biblioteca-gateway-1 cpu=185.41% mem=9.754MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.55MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.07% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=65.57MiB / 3.815GiB
+15:19:56
+biblioteca-gateway-1 cpu=118.20% mem=9.984MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.43MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.13% mem=65.5MiB / 3.815GiB
+15:19:58
+biblioteca-gateway-1 cpu=187.19% mem=9.863MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.25MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.11% mem=65.56MiB / 3.815GiB
+15:20:00
+biblioteca-gateway-1 cpu=76.17% mem=9.816MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.25MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.13% mem=65.47MiB / 3.815GiB
+15:20:02
+biblioteca-gateway-1 cpu=132.56% mem=9.879MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.25MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.07% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=65.43MiB / 3.815GiB
+15:20:04
+biblioteca-gateway-1 cpu=190.00% mem=9.965MiB / 3.815GiB
+biblioteca-books-1 cpu=0.03% mem=13.48MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.07% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=65.45MiB / 3.815GiB
+15:20:06
+biblioteca-gateway-1 cpu=191.17% mem=9.633MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.38MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=65.49MiB / 3.815GiB
+15:20:08
+biblioteca-gateway-1 cpu=146.87% mem=9.238MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.25MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.13% mem=65.56MiB / 3.815GiB
+15:20:10
+biblioteca-gateway-1 cpu=25.20% mem=8.594MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.25MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.14% mem=65.48MiB / 3.815GiB
+15:20:12
+biblioteca-gateway-1 cpu=0.00% mem=7.969MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.25MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.09% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.14% mem=65.5MiB / 3.815GiB
+15:20:14
+biblioteca-gateway-1 cpu=0.00% mem=7.859MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.53MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.09% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.15% mem=65.46MiB / 3.815GiB
+15:20:16
+biblioteca-gateway-1 cpu=27.85% mem=9.469MiB / 3.815GiB
+biblioteca-books-1 cpu=1.57% mem=13.41MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=1.13% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.93% mem=65.55MiB / 3.815GiB
+15:20:18
+biblioteca-gateway-1 cpu=30.60% mem=9.684MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.29MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.07% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.15% mem=65.55MiB / 3.815GiB
+15:20:20
+biblioteca-gateway-1 cpu=171.99% mem=9.801MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.29MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.09% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.11% mem=65.37MiB / 3.815GiB
+15:20:22
+biblioteca-gateway-1 cpu=186.95% mem=9.941MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.29MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.07% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=65.52MiB / 3.815GiB
+15:20:24
+biblioteca-gateway-1 cpu=187.25% mem=9.988MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.6MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.07% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.10% mem=65.32MiB / 3.815GiB
+15:20:26
+biblioteca-gateway-1 cpu=183.50% mem=9.766MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.29MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.49% mem=65.38MiB / 3.815GiB
+15:20:28
+biblioteca-gateway-1 cpu=187.93% mem=9.938MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.29MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.50% mem=65.51MiB / 3.815GiB
+15:20:30
+biblioteca-gateway-1 cpu=185.72% mem=9.828MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.29MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.46% mem=65.7MiB / 3.815GiB
+15:20:32
+biblioteca-gateway-1 cpu=182.68% mem=9.75MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.29MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.06% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.53% mem=65.49MiB / 3.815GiB
+15:20:34
+biblioteca-gateway-1 cpu=179.83% mem=9.926MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.44MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.21% mem=204.4MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.43% mem=65.68MiB / 3.815GiB
+15:20:36
+biblioteca-gateway-1 cpu=185.40% mem=9.828MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.39MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.02% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.47% mem=65.4MiB / 3.815GiB
+15:20:38
+biblioteca-gateway-1 cpu=184.54% mem=9.926MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.29MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=1.82% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.53% mem=65.6MiB / 3.815GiB
+15:20:40
+biblioteca-gateway-1 cpu=181.02% mem=9.926MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.29MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.16% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.37% mem=65.54MiB / 3.815GiB
+15:20:42
+biblioteca-gateway-1 cpu=176.05% mem=9.805MiB / 3.815GiB
+biblioteca-books-1 cpu=0.02% mem=13.29MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.29% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.34% mem=65.5MiB / 3.815GiB
+15:20:44
+biblioteca-gateway-1 cpu=181.92% mem=10.03MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.48MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.52% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.35% mem=65.54MiB / 3.815GiB
+15:20:46
+biblioteca-gateway-1 cpu=0.00% mem=8.219MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.48MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.52% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.93% mem=65.62MiB / 3.815GiB
+15:20:48
+biblioteca-gateway-1 cpu=0.00% mem=8.062MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.29MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.52% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.02% mem=65.48MiB / 3.815GiB
+15:20:50
+biblioteca-gateway-1 cpu=0.86% mem=8.102MiB / 3.815GiB
+biblioteca-books-1 cpu=14.06% mem=13.74MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.85% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.57% mem=65.65MiB / 3.815GiB
+15:20:52
+biblioteca-gateway-1 cpu=52.87% mem=10.75MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.67MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.45% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.95% mem=65.59MiB / 3.815GiB
+15:20:54
+biblioteca-gateway-1 cpu=169.62% mem=10.94MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.83MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.26% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.54% mem=65.45MiB / 3.815GiB
+15:20:56
+biblioteca-gateway-1 cpu=177.64% mem=10.76MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.67MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.36% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.56% mem=65.47MiB / 3.815GiB
+15:20:58
+biblioteca-gateway-1 cpu=131.94% mem=11.06MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.42MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.23% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=3.13% mem=65.59MiB / 3.815GiB
+15:21:00
+biblioteca-gateway-1 cpu=170.60% mem=10.84MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.42MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.98% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.39% mem=65.44MiB / 3.815GiB
+15:21:02
+biblioteca-gateway-1 cpu=169.95% mem=10.95MiB / 3.815GiB
+biblioteca-books-1 cpu=0.02% mem=13.42MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.38% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.46% mem=65.37MiB / 3.815GiB
+15:21:04
+biblioteca-gateway-1 cpu=176.16% mem=10.85MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.71MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=6.00% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.46% mem=65.59MiB / 3.815GiB
+15:21:06
+biblioteca-gateway-1 cpu=172.19% mem=10.71MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.51MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.76% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.57% mem=65.36MiB / 3.815GiB
+15:21:08
+biblioteca-gateway-1 cpu=178.73% mem=10.91MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.42MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.30% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.56% mem=65.61MiB / 3.815GiB
+15:21:10
+biblioteca-gateway-1 cpu=92.18% mem=10.82MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.42MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.30% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.82% mem=65.65MiB / 3.815GiB
+15:21:12
+biblioteca-gateway-1 cpu=176.67% mem=10.87MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.42MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.22% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.63% mem=67.15MiB / 3.815GiB
+15:21:14
+biblioteca-gateway-1 cpu=151.46% mem=11.03MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.43MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.33% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=65.76MiB / 3.815GiB
+15:21:16
+biblioteca-gateway-1 cpu=181.35% mem=10.92MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.42MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.36% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.09% mem=65.38MiB / 3.815GiB
+15:21:18
+biblioteca-gateway-1 cpu=45.89% mem=10.97MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.42MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.69% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.20% mem=65.5MiB / 3.815GiB
+15:21:21
+biblioteca-gateway-1 cpu=130.68% mem=8.738MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.42MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.52% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.11% mem=65.53MiB / 3.815GiB
+15:21:23
+biblioteca-gateway-1 cpu=0.00% mem=7.824MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.42MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.23% mem=206.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.13% mem=65.56MiB / 3.815GiB
+15:21:25
+biblioteca-gateway-1 cpu=0.00% mem=7.816MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.51MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.53% mem=204.5MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.13% mem=65.36MiB / 3.815GiB
+15:21:27
+biblioteca-gateway-1 cpu=44.92% mem=10.32MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.55MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.02% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.20% mem=65.74MiB / 3.815GiB
+15:21:29
+biblioteca-gateway-1 cpu=136.96% mem=10.85MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.45MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.13% mem=65.55MiB / 3.815GiB
+15:21:31
+biblioteca-gateway-1 cpu=175.99% mem=10.86MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.45MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204.4MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.11% mem=65.32MiB / 3.815GiB
+15:21:33
+biblioteca-gateway-1 cpu=183.07% mem=10.7MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.45MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.11% mem=65.52MiB / 3.815GiB
+15:21:35
+biblioteca-gateway-1 cpu=149.63% mem=10.65MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.68MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=65.47MiB / 3.815GiB
+15:21:37
+biblioteca-gateway-1 cpu=189.40% mem=10.64MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.68MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.02% mem=204.4MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=65.43MiB / 3.815GiB
+15:21:39
+biblioteca-gateway-1 cpu=185.27% mem=10.7MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.61MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.01% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.13% mem=65.58MiB / 3.815GiB
+15:21:41
+biblioteca-gateway-1 cpu=189.24% mem=10.69MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.61MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.01% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.13% mem=65.67MiB / 3.815GiB
+15:21:43
+biblioteca-gateway-1 cpu=109.90% mem=10.91MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.61MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.01% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.14% mem=65.7MiB / 3.815GiB
+15:21:45
+biblioteca-gateway-1 cpu=186.09% mem=10.98MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.62MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.65% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.11% mem=65.53MiB / 3.815GiB
+15:21:47
+biblioteca-gateway-1 cpu=114.53% mem=10.68MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.45MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.02% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.16% mem=65.33MiB / 3.815GiB
+15:21:49
+biblioteca-gateway-1 cpu=188.85% mem=10.83MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.45MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.15% mem=65.65MiB / 3.815GiB
+15:21:51
+biblioteca-gateway-1 cpu=191.10% mem=11.06MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.45MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.09% mem=65.36MiB / 3.815GiB
+15:21:53
+biblioteca-gateway-1 cpu=189.45% mem=11.03MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.45MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.11% mem=65.38MiB / 3.815GiB
+15:21:55
+biblioteca-gateway-1 cpu=68.32% mem=10.31MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.73MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.11% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.14% mem=65.39MiB / 3.815GiB
+15:21:57
+biblioteca-gateway-1 cpu=0.00% mem=8.219MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.73MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.50% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.15% mem=65.47MiB / 3.815GiB
+15:21:59
+biblioteca-gateway-1 cpu=0.00% mem=7.934MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.45MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.49% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.16% mem=65.59MiB / 3.815GiB
+15:22:01
+biblioteca-gateway-1 cpu=4.53% mem=10.55MiB / 3.815GiB
+biblioteca-books-1 cpu=14.33% mem=13.48MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.98% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.23% mem=73.35MiB / 3.815GiB
+15:22:03
+biblioteca-gateway-1 cpu=51.89% mem=10.92MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.4MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=4.02% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.34% mem=73.65MiB / 3.815GiB
+15:22:05
+biblioteca-gateway-1 cpu=174.44% mem=10.73MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.62MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.91% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.66% mem=73.38MiB / 3.815GiB
+15:22:07
+biblioteca-gateway-1 cpu=150.11% mem=10.83MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.48MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.31% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.59% mem=73.62MiB / 3.815GiB
+15:22:09
+biblioteca-gateway-1 cpu=176.93% mem=10.53MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.48MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.16% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.61% mem=73.36MiB / 3.815GiB
+15:22:11
+biblioteca-gateway-1 cpu=94.13% mem=10.78MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.34% mem=204.4MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.53% mem=73.56MiB / 3.815GiB
+15:22:13
+biblioteca-gateway-1 cpu=176.89% mem=10.81MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.62% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.55% mem=73.64MiB / 3.815GiB
+15:22:15
+biblioteca-gateway-1 cpu=105.73% mem=10.7MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.57MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.62% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.81% mem=73.55MiB / 3.815GiB
+15:22:17
+biblioteca-gateway-1 cpu=176.64% mem=10.8MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.38MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.42% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.63% mem=73.75MiB / 3.815GiB
+15:22:19
+biblioteca-gateway-1 cpu=113.89% mem=10.75MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.60% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.56% mem=73.69MiB / 3.815GiB
+15:22:21
+biblioteca-gateway-1 cpu=169.74% mem=10.71MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.32% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.80% mem=73.55MiB / 3.815GiB
+15:22:23
+biblioteca-gateway-1 cpu=134.71% mem=10.96MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.39% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.68% mem=73.66MiB / 3.815GiB
+15:22:25
+biblioteca-gateway-1 cpu=175.32% mem=10.75MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.52MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.50% mem=204.4MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.73% mem=73.56MiB / 3.815GiB
+15:22:27
+biblioteca-gateway-1 cpu=129.36% mem=10.92MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.21% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.75% mem=73.71MiB / 3.815GiB
+15:22:29
+biblioteca-gateway-1 cpu=171.37% mem=10.75MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.72% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.53% mem=73.54MiB / 3.815GiB
+15:22:31
+biblioteca-gateway-1 cpu=118.83% mem=8.156MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.47% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.18% mem=73.57MiB / 3.815GiB
+15:22:33
+biblioteca-gateway-1 cpu=0.00% mem=8.031MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.48% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.05% mem=73.49MiB / 3.815GiB
+15:22:35
+biblioteca-gateway-1 cpu=0.00% mem=7.777MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.7MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.47% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.99% mem=73.66MiB / 3.815GiB
+15:22:37
+biblioteca-gateway-1 cpu=44.93% mem=12.93MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.24MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.60% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.44% mem=73.55MiB / 3.815GiB
+15:22:39
+biblioteca-gateway-1 cpu=166.31% mem=12.62MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.91% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.65% mem=73.77MiB / 3.815GiB
+15:22:41
+biblioteca-gateway-1 cpu=167.53% mem=12.55MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.22% mem=205.6MiB / 3.815GiB
+biblioteca-nats-1 cpu=3.09% mem=73.51MiB / 3.815GiB
+15:22:43
+biblioteca-gateway-1 cpu=163.07% mem=12.8MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.01% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=3.05% mem=73.62MiB / 3.815GiB
+15:22:45
+biblioteca-gateway-1 cpu=167.42% mem=12.91MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.41MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.02% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.96% mem=73.51MiB / 3.815GiB
+15:22:47
+biblioteca-gateway-1 cpu=166.04% mem=12.55MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.76% mem=73.46MiB / 3.815GiB
+15:22:49
+biblioteca-gateway-1 cpu=179.70% mem=13.07MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204.3MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.06% mem=75.54MiB / 3.815GiB
+15:22:51
+biblioteca-gateway-1 cpu=181.92% mem=13.15MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=73.57MiB / 3.815GiB
+15:22:53
+biblioteca-gateway-1 cpu=180.11% mem=12.99MiB / 3.815GiB
+biblioteca-books-1 cpu=1.84% mem=14.98MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.10% mem=73.45MiB / 3.815GiB
+15:22:55
+biblioteca-gateway-1 cpu=183.26% mem=12.7MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.10% mem=73.26MiB / 3.815GiB
+15:22:57
+biblioteca-gateway-1 cpu=95.60% mem=12.76MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.03% mem=203.8MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.11% mem=73.26MiB / 3.815GiB
+15:22:59
+biblioteca-gateway-1 cpu=132.85% mem=12.42MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.01% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.10% mem=73.34MiB / 3.815GiB
+15:23:01
+biblioteca-gateway-1 cpu=176.79% mem=12.83MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.01% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.11% mem=73.16MiB / 3.815GiB
+15:23:04
+biblioteca-gateway-1 cpu=181.26% mem=12.83MiB / 3.815GiB
+biblioteca-books-1 cpu=1.77% mem=16.22MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.01% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.17% mem=73.06MiB / 3.815GiB
+15:23:06
+biblioteca-gateway-1 cpu=47.20% mem=12.82MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.38MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.01% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.13% mem=73.14MiB / 3.815GiB
+15:23:08
+biblioteca-gateway-1 cpu=0.00% mem=8.363MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.38MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.01% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.14% mem=73.09MiB / 3.815GiB
+15:23:10
+biblioteca-gateway-1 cpu=0.00% mem=8.219MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.14% mem=73.21MiB / 3.815GiB
+15:23:12
+biblioteca-gateway-1 cpu=8.04% mem=12.77MiB / 3.815GiB
+biblioteca-books-1 cpu=14.13% mem=13.71MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=1.49% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.83% mem=73.41MiB / 3.815GiB
+15:23:14
+biblioteca-gateway-1 cpu=125.62% mem=12.84MiB / 3.815GiB
+biblioteca-books-1 cpu=0.93% mem=14.96MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=203.7MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.10% mem=73.07MiB / 3.815GiB
+15:23:16
+biblioteca-gateway-1 cpu=172.93% mem=12.66MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.46MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.11% mem=73.25MiB / 3.815GiB
+15:23:18
+biblioteca-gateway-1 cpu=172.42% mem=12.82MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.02% mem=203.8MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.13% mem=73.33MiB / 3.815GiB
+15:23:20
+biblioteca-gateway-1 cpu=177.47% mem=12.86MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.18% mem=204.2MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.13% mem=73.24MiB / 3.815GiB
+15:23:22
+biblioteca-gateway-1 cpu=107.77% mem=12.62MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.77% mem=203.8MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.15% mem=73.21MiB / 3.815GiB
+15:23:24
+biblioteca-gateway-1 cpu=171.04% mem=12.71MiB / 3.815GiB
+biblioteca-books-1 cpu=0.12% mem=13.73MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.70% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.11% mem=73.05MiB / 3.815GiB
+15:23:26
+biblioteca-gateway-1 cpu=165.96% mem=12.93MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.89% mem=203.7MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.12% mem=73.02MiB / 3.815GiB
+15:23:28
+biblioteca-gateway-1 cpu=177.86% mem=12.59MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.68% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.11% mem=73.11MiB / 3.815GiB
+15:23:30
+biblioteca-gateway-1 cpu=77.20% mem=12.81MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=4.12% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.18% mem=73.25MiB / 3.815GiB
+15:23:32
+biblioteca-gateway-1 cpu=173.63% mem=12.85MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.37% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.10% mem=73.24MiB / 3.815GiB
+15:23:34
+biblioteca-gateway-1 cpu=159.74% mem=12.9MiB / 3.815GiB
+biblioteca-books-1 cpu=2.05% mem=15.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.84% mem=203.8MiB / 3.815GiB
+biblioteca-nats-1 cpu=3.16% mem=73.22MiB / 3.815GiB
+15:23:36
+biblioteca-gateway-1 cpu=170.33% mem=12.86MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.64MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.46% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.66% mem=73.35MiB / 3.815GiB
+15:23:38
+biblioteca-gateway-1 cpu=159.78% mem=13MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.4MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.85% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.95% mem=73.31MiB / 3.815GiB
+15:23:40
+biblioteca-gateway-1 cpu=169.76% mem=12.83MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.4MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.48% mem=203.8MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.92% mem=73.31MiB / 3.815GiB
+15:23:42
+biblioteca-gateway-1 cpu=29.01% mem=8.41MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.4MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.57% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=3.05% mem=73.14MiB / 3.815GiB
+15:23:44
+biblioteca-gateway-1 cpu=0.00% mem=8.41MiB / 3.815GiB
+biblioteca-books-1 cpu=1.86% mem=13.54MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.47% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.96% mem=73.23MiB / 3.815GiB
+15:23:46
+biblioteca-gateway-1 cpu=0.00% mem=7.98MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.54MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=2.51% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=1.97% mem=73.29MiB / 3.815GiB
+15:23:48
+biblioteca-gateway-1 cpu=70.97% mem=12.73MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.32MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.20% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=3.25% mem=73.19MiB / 3.815GiB
+15:23:50
+biblioteca-gateway-1 cpu=140.46% mem=12.56MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.04% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.97% mem=73.33MiB / 3.815GiB
+15:23:52
+biblioteca-gateway-1 cpu=170.72% mem=12.72MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.26% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.78% mem=73.36MiB / 3.815GiB
+15:23:54
+biblioteca-gateway-1 cpu=163.21% mem=12.67MiB / 3.815GiB
+biblioteca-books-1 cpu=2.71% mem=13.5MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.77% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=3.19% mem=73.42MiB / 3.815GiB
+15:23:56
+biblioteca-gateway-1 cpu=168.30% mem=12.84MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.5MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.28% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.83% mem=73.15MiB / 3.815GiB
+15:23:58
+biblioteca-gateway-1 cpu=42.23% mem=12.88MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=3.78% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.13% mem=73.4MiB / 3.815GiB
+15:24:00
+biblioteca-gateway-1 cpu=70.71% mem=12.34MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=1.34% mem=205.4MiB / 3.815GiB
+biblioteca-nats-1 cpu=3.00% mem=73.39MiB / 3.815GiB
+15:24:02
+biblioteca-gateway-1 cpu=123.49% mem=13.11MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=203.8MiB / 3.815GiB
+biblioteca-nats-1 cpu=3.00% mem=73.21MiB / 3.815GiB
+15:24:04
+biblioteca-gateway-1 cpu=170.27% mem=12.91MiB / 3.815GiB
+biblioteca-books-1 cpu=2.97% mem=13.55MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.01% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=3.21% mem=73.22MiB / 3.815GiB
+15:24:06
+biblioteca-gateway-1 cpu=50.64% mem=12.57MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.5MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=3.22% mem=73.48MiB / 3.815GiB
+15:24:08
+biblioteca-gateway-1 cpu=168.60% mem=13.03MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.71% mem=73.44MiB / 3.815GiB
+15:24:10
+biblioteca-gateway-1 cpu=67.17% mem=12.53MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204.1MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.41% mem=73.35MiB / 3.815GiB
+15:24:12
+biblioteca-gateway-1 cpu=176.17% mem=12.79MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.82% mem=73.47MiB / 3.815GiB
+15:24:14
+biblioteca-gateway-1 cpu=54.71% mem=12.77MiB / 3.815GiB
+biblioteca-books-1 cpu=2.86% mem=13.51MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.01% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.94% mem=73.45MiB / 3.815GiB
+15:24:16
+biblioteca-gateway-1 cpu=169.46% mem=13.13MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=3.02% mem=73.34MiB / 3.815GiB
+15:24:18
+biblioteca-gateway-1 cpu=0.00% mem=8.352MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=204MiB / 3.815GiB
+biblioteca-nats-1 cpu=2.02% mem=73.28MiB / 3.815GiB
+15:24:20
+biblioteca-gateway-1 cpu=0.00% mem=8.211MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=203.9MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.14% mem=73.28MiB / 3.815GiB
+15:24:22
+biblioteca-gateway-1 cpu=0.00% mem=7.957MiB / 3.815GiB
+biblioteca-books-1 cpu=0.00% mem=13.23MiB / 3.815GiB
+biblioteca-books-postgres-1 cpu=0.00% mem=203.7MiB / 3.815GiB
+biblioteca-nats-1 cpu=0.14% mem=73.09MiB / 3.815GiB
+15:24:24

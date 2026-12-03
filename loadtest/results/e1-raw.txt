@@ -1,0 +1,148 @@
+### client=mac vus=1 rep=1 start=21:40:56
+setup ok: loadtest-1796161256401516000@teste.local com 20 livros
+cenario=list vus=1 duracao=30.0s
+requisicoes=151 req/s=5.0 erros=0 (0.00%)
+latencia ms: p50=105.0 p95=107.8 p99=220.7 max=10001.6
+### client=mac vus=1 rep=2 start=21:41:34
+setup ok: loadtest-1796161294144699000@teste.local com 20 livros
+cenario=list vus=1 duracao=31.0s
+requisicoes=258 req/s=8.3 erros=0 (0.00%)
+latencia ms: p50=105.5 p95=108.6 p99=148.3 max=2749.2
+### client=mac vus=1 rep=3 start=21:42:12
+setup ok: loadtest-1796161332799812000@teste.local com 20 livros
+cenario=list vus=1 duracao=30.0s
+requisicoes=111 req/s=3.7 erros=0 (0.00%)
+latencia ms: p50=109.6 p95=690.2 p99=1653.1 max=6494.3
+### client=mac vus=10 rep=1 start=21:42:52
+setup ok: loadtest-1796161372196096000@teste.local com 20 livros
+cenario=list vus=10 duracao=30.6s
+requisicoes=753 req/s=24.6 erros=0 (0.00%)
+latencia ms: p50=212.2 p95=1236.3 p99=3051.4 max=8391.8
+### client=mac vus=10 rep=2 start=21:43:30
+setup ok: loadtest-1796161410548994000@teste.local com 20 livros
+cenario=list vus=10 duracao=34.3s
+requisicoes=464 req/s=13.5 erros=5 (1.08%)
+latencia ms: p50=208.0 p95=3633.8 p99=10000.8 max=10001.5
+### client=mac vus=10 rep=3 start=21:44:12
+setup ok: loadtest-1796161452561393000@teste.local com 20 livros
+cenario=list vus=10 duracao=30.1s
+requisicoes=2828 req/s=94.0 erros=0 (0.00%)
+latencia ms: p50=105.3 p95=108.1 p99=110.9 max=316.9
+### client=mac vus=50 rep=1 start=21:44:53
+setup ok: loadtest-1796161493472344000@teste.local com 20 livros
+cenario=list vus=50 duracao=30.6s
+requisicoes=9813 req/s=321.0 erros=15 (0.15%)
+latencia ms: p50=106.0 p95=111.4 p99=316.5 max=10001.3
+### client=mac vus=50 rep=2 start=21:45:31
+setup ok: loadtest-1796161531637711000@teste.local com 20 livros
+cenario=list vus=50 duracao=30.8s
+requisicoes=12323 req/s=400.4 erros=0 (0.00%)
+latencia ms: p50=107.8 p95=143.1 p99=638.2 max=1263.6
+### client=mac vus=50 rep=3 start=21:46:14
+setup ok: loadtest-1796161574379493000@teste.local com 20 livros
+cenario=list vus=50 duracao=30.6s
+requisicoes=7441 req/s=243.0 erros=0 (0.00%)
+latencia ms: p50=118.9 p95=651.7 p99=1483.5 max=3305.3
+### client=mac vus=100 rep=1 start=21:46:52
+setup ok: loadtest-1796161612621734000@teste.local com 20 livros
+cenario=list vus=100 duracao=30.2s
+requisicoes=13708 req/s=454.4 erros=1 (0.01%)
+latencia ms: p50=117.7 p95=640.6 p99=1798.8 max=10001.4
+### client=mac vus=100 rep=2 start=21:47:30
+setup ok: loadtest-1796161650515175000@teste.local com 20 livros
+cenario=list vus=100 duracao=30.3s
+requisicoes=12132 req/s=400.3 erros=0 (0.00%)
+latencia ms: p50=145.4 p95=773.9 p99=1319.3 max=3013.8
+### client=mac vus=100 rep=3 start=21:48:08
+2026/12/01 18:48:19 setup: create book: status 0: Post "http://20.127.31.213/books": context deadline exceeded (Client.Timeout exceeded while awaiting headers)
+### client=mac vus=200 rep=1 start=21:48:24
+setup ok: loadtest-1796161704459831000@teste.local com 20 livros
+cenario=list vus=200 duracao=30.1s
+requisicoes=36365 req/s=1208.2 erros=0 (0.00%)
+latencia ms: p50=129.6 p95=300.5 p99=956.8 max=3206.8
+### client=mac vus=200 rep=2 start=21:49:04
+setup ok: loadtest-1796161744516768000@teste.local com 20 livros
+cenario=list vus=200 duracao=30.6s
+requisicoes=32037 req/s=1047.3 erros=0 (0.00%)
+latencia ms: p50=132.8 p95=420.4 p99=1135.6 max=4770.4
+### client=mac vus=200 rep=3 start=21:49:42
+setup ok: loadtest-1796161782841631000@teste.local com 20 livros
+cenario=list vus=200 duracao=30.1s
+requisicoes=45519 req/s=1511.2 erros=0 (0.00%)
+latencia ms: p50=123.3 p95=177.4 p99=244.6 max=1108.5
+### client=azure vus=1 rep=1 start=21:50:20
+setup ok: loadtest-1796161821971111074@teste.local com 20 livros
+cenario=list vus=1 duracao=30.0s
+requisicoes=31516 req/s=1050.5 erros=0 (0.00%)
+latencia ms: p50=0.9 p95=1.4 p99=1.8 max=6.7
+### client=azure vus=1 rep=2 start=21:50:57
+setup ok: loadtest-1796161858730349964@teste.local com 20 livros
+cenario=list vus=1 duracao=30.0s
+requisicoes=31353 req/s=1045.1 erros=0 (0.00%)
+latencia ms: p50=0.9 p95=1.4 p99=1.8 max=5.5
+### client=azure vus=1 rep=3 start=21:51:33
+setup ok: loadtest-1796161895378920491@teste.local com 20 livros
+cenario=list vus=1 duracao=30.0s
+requisicoes=31026 req/s=1034.2 erros=0 (0.00%)
+latencia ms: p50=0.9 p95=1.4 p99=1.9 max=5.3
+### client=azure vus=10 rep=1 start=21:52:10
+setup ok: loadtest-1796161932025787541@teste.local com 20 livros
+cenario=list vus=10 duracao=30.0s
+requisicoes=43039 req/s=1434.5 erros=0 (0.00%)
+latencia ms: p50=6.7 p95=11.5 p99=14.9 max=28.9
+### client=azure vus=10 rep=2 start=21:52:47
+setup ok: loadtest-1796161968676141714@teste.local com 20 livros
+cenario=list vus=10 duracao=30.0s
+requisicoes=43085 req/s=1436.0 erros=0 (0.00%)
+latencia ms: p50=6.7 p95=11.5 p99=15.1 max=30.6
+### client=azure vus=10 rep=3 start=21:53:23
+setup ok: loadtest-1796162005398640293@teste.local com 20 livros
+cenario=list vus=10 duracao=30.0s
+requisicoes=42562 req/s=1418.4 erros=0 (0.00%)
+latencia ms: p50=6.7 p95=11.7 p99=15.5 max=34.6
+### client=azure vus=50 rep=1 start=21:54:00
+setup ok: loadtest-1796162042075589012@teste.local com 20 livros
+cenario=list vus=50 duracao=30.0s
+requisicoes=43589 req/s=1451.9 erros=0 (0.00%)
+latencia ms: p50=33.2 p95=45.8 p99=56.5 max=81.1
+### client=azure vus=50 rep=2 start=21:54:37
+setup ok: loadtest-1796162078752495505@teste.local com 20 livros
+cenario=list vus=50 duracao=30.0s
+requisicoes=43240 req/s=1439.8 erros=0 (0.00%)
+latencia ms: p50=33.6 p95=45.6 p99=56.3 max=91.8
+### client=azure vus=50 rep=3 start=21:55:14
+setup ok: loadtest-1796162115450396606@teste.local com 20 livros
+cenario=list vus=50 duracao=30.0s
+requisicoes=43865 req/s=1460.9 erros=0 (0.00%)
+latencia ms: p50=33.1 p95=45.4 p99=55.9 max=86.6
+### client=azure vus=100 rep=1 start=21:55:50
+setup ok: loadtest-1796162152154075064@teste.local com 20 livros
+cenario=list vus=100 duracao=30.0s
+requisicoes=44747 req/s=1489.1 erros=0 (0.00%)
+latencia ms: p50=65.3 p95=82.7 p99=93.3 max=122.5
+### client=azure vus=100 rep=2 start=21:56:27
+setup ok: loadtest-1796162188885772803@teste.local com 20 livros
+cenario=list vus=100 duracao=30.1s
+requisicoes=44374 req/s=1476.6 erros=0 (0.00%)
+latencia ms: p50=65.7 p95=86.0 p99=100.7 max=119.5
+### client=azure vus=100 rep=3 start=21:57:04
+setup ok: loadtest-1796162226107464013@teste.local com 20 livros
+cenario=list vus=100 duracao=30.1s
+requisicoes=44387 req/s=1475.8 erros=0 (0.00%)
+latencia ms: p50=65.7 p95=85.5 p99=98.3 max=115.2
+### client=azure vus=200 rep=1 start=21:57:41
+setup ok: loadtest-1796162264262196158@teste.local com 20 livros
+cenario=list vus=200 duracao=30.1s
+requisicoes=44210 req/s=1468.7 erros=0 (0.00%)
+latencia ms: p50=131.9 p95=163.9 p99=181.1 max=222.3
+### client=azure vus=200 rep=2 start=21:58:19
+setup ok: loadtest-1796162301209156719@teste.local com 20 livros
+cenario=list vus=200 duracao=30.1s
+requisicoes=44058 req/s=1463.6 erros=0 (0.00%)
+latencia ms: p50=132.9 p95=163.4 p99=176.4 max=239.6
+### client=azure vus=200 rep=3 start=21:58:56
+setup ok: loadtest-1796162338119781310@teste.local com 20 livros
+cenario=list vus=200 duracao=30.1s
+requisicoes=44143 req/s=1466.0 erros=0 (0.00%)
+latencia ms: p50=132.7 p95=162.0 p99=183.6 max=232.4
+### fim 21:59:33

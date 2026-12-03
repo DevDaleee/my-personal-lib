@@ -1,0 +1,181 @@
+### client=loadgen scenario=mixed vus=1 rep=1 start=15:24:34
+setup ok: loadtest-1796311474709010869@teste.local com 20 livros
+cenario=mixed vus=1 duracao=30.0s
+requisicoes=6024 req/s=200.8 erros=0 (0.00%)
+latencia ms: p50=1.6 p95=29.9 p99=32.0 max=274.8
+op=list requisicoes=4194 req/s=139.8 erros=0 (0.00%)
+op=list latencia ms: p50=1.4 p95=2.1 p99=2.7 max=6.1
+op=progress requisicoes=1230 req/s=41.0 erros=0 (0.00%)
+op=progress latencia ms: p50=3.4 p95=5.3 p99=64.5 max=274.8
+op=stats requisicoes=600 req/s=20.0 erros=0 (0.00%)
+op=stats latencia ms: p50=29.3 p95=32.3 p99=35.6 max=61.8
+consistencia: patch_200=1230 eventos_no_stats=1230 atraso_ate_alcancar=0.0s
+### client=loadgen scenario=mixed vus=1 rep=2 start=15:25:09
+setup ok: loadtest-1796311509920982076@teste.local com 20 livros
+cenario=mixed vus=1 duracao=30.0s
+requisicoes=5797 req/s=193.1 erros=0 (0.00%)
+latencia ms: p50=1.7 p95=28.7 p99=32.1 max=246.6
+op=list requisicoes=4043 req/s=134.7 erros=0 (0.00%)
+op=list latencia ms: p50=1.6 p95=2.3 p99=2.9 max=6.0
+op=progress requisicoes=1160 req/s=38.6 erros=0 (0.00%)
+op=progress latencia ms: p50=3.5 p95=5.8 p99=70.7 max=246.6
+op=stats requisicoes=594 req/s=19.8 erros=0 (0.00%)
+op=stats latencia ms: p50=27.6 p95=32.1 p99=33.5 max=35.7
+consistencia: patch_200=1160 eventos_no_stats=1160 atraso_ate_alcancar=0.0s
+### client=loadgen scenario=mixed vus=1 rep=3 start=15:25:45
+setup ok: loadtest-1796311545277473108@teste.local com 20 livros
+cenario=mixed vus=1 duracao=30.0s
+requisicoes=6393 req/s=213.0 erros=0 (0.00%)
+latencia ms: p50=1.6 p95=27.5 p99=31.8 max=379.9
+op=list requisicoes=4505 req/s=150.1 erros=0 (0.00%)
+op=list latencia ms: p50=1.5 p95=2.1 p99=2.7 max=6.1
+op=progress requisicoes=1292 req/s=43.0 erros=0 (0.00%)
+op=progress latencia ms: p50=3.5 p95=5.4 p99=27.9 max=379.9
+op=stats requisicoes=596 req/s=19.9 erros=0 (0.00%)
+op=stats latencia ms: p50=27.7 p95=32.1 p99=37.0 max=86.8
+consistencia: patch_200=1292 eventos_no_stats=1292 atraso_ate_alcancar=0.0s
+### client=loadgen scenario=mixed vus=10 rep=1 start=15:26:20
+setup ok: loadtest-1796311580509010745@teste.local com 20 livros
+cenario=mixed vus=10 duracao=30.1s
+requisicoes=37805 req/s=1257.2 erros=0 (0.00%)
+latencia ms: p50=4.9 p95=29.3 p99=32.0 max=135.2
+op=list requisicoes=26397 req/s=877.8 erros=0 (0.00%)
+op=list latencia ms: p50=3.9 p95=8.0 p99=12.4 max=128.1
+op=progress requisicoes=7602 req/s=252.8 erros=0 (0.00%)
+op=progress latencia ms: p50=8.3 p95=17.3 p99=47.7 max=135.2
+op=stats requisicoes=3806 req/s=126.6 erros=0 (0.00%)
+op=stats latencia ms: p50=27.7 p95=32.0 p99=33.0 max=35.7
+consistencia: patch_200=7602 eventos_no_stats=7602 atraso_ate_alcancar=0.0s
+### client=loadgen scenario=mixed vus=10 rep=2 start=15:26:55
+setup ok: loadtest-1796311615814630897@teste.local com 20 livros
+cenario=mixed vus=10 duracao=30.1s
+requisicoes=37719 req/s=1252.9 erros=0 (0.00%)
+latencia ms: p50=4.8 p95=28.8 p99=32.3 max=192.6
+op=list requisicoes=26456 req/s=878.8 erros=0 (0.00%)
+op=list latencia ms: p50=3.9 p95=7.9 p99=11.5 max=186.0
+op=progress requisicoes=7404 req/s=245.9 erros=0 (0.00%)
+op=progress latencia ms: p50=8.2 p95=15.1 p99=33.5 max=192.6
+op=stats requisicoes=3859 req/s=128.2 erros=0 (0.00%)
+op=stats latencia ms: p50=27.7 p95=32.6 p99=38.4 max=125.0
+consistencia: patch_200=7404 eventos_no_stats=7404 atraso_ate_alcancar=0.0s
+### client=loadgen scenario=mixed vus=10 rep=3 start=15:27:31
+setup ok: loadtest-1796311651141694879@teste.local com 20 livros
+cenario=mixed vus=10 duracao=30.1s
+requisicoes=32853 req/s=1093.2 erros=0 (0.00%)
+latencia ms: p50=4.9 p95=30.6 p99=65.4 max=314.3
+op=list requisicoes=22988 req/s=764.9 erros=0 (0.00%)
+op=list latencia ms: p50=3.9 p95=8.3 p99=38.3 max=247.2
+op=progress requisicoes=6482 req/s=215.7 erros=0 (0.00%)
+op=progress latencia ms: p50=8.6 p95=40.2 p99=104.2 max=314.3
+op=stats requisicoes=3383 req/s=112.6 erros=0 (0.00%)
+op=stats latencia ms: p50=28.2 p95=32.2 p99=34.6 max=94.7
+consistencia: patch_200=6482 eventos_no_stats=6482 atraso_ate_alcancar=0.3s
+### client=loadgen scenario=mixed vus=50 rep=1 start=15:28:06
+setup ok: loadtest-1796311686659646304@teste.local com 20 livros
+cenario=mixed vus=50 duracao=30.0s
+requisicoes=37997 req/s=1265.3 erros=0 (0.00%)
+latencia ms: p50=36.2 p95=57.2 p99=124.5 max=215.8
+op=list requisicoes=26578 req/s=885.0 erros=0 (0.00%)
+op=list latencia ms: p50=35.8 p95=56.0 p99=122.9 max=204.4
+op=progress requisicoes=7584 req/s=252.5 erros=0 (0.00%)
+op=progress latencia ms: p50=41.1 p95=67.6 p99=135.7 max=215.8
+op=stats requisicoes=3835 req/s=127.7 erros=0 (0.00%)
+op=stats latencia ms: p50=28.0 p95=32.2 p99=33.3 max=67.2
+consistencia: patch_200=7584 eventos_no_stats=7584 atraso_ate_alcancar=0.0s
+### client=loadgen scenario=mixed vus=50 rep=2 start=15:28:41
+setup ok: loadtest-1796311721927263002@teste.local com 20 livros
+cenario=mixed vus=50 duracao=30.0s
+requisicoes=36561 req/s=1217.4 erros=0 (0.00%)
+latencia ms: p50=35.7 p95=67.0 p99=152.8 max=281.6
+op=list requisicoes=25784 req/s=858.6 erros=0 (0.00%)
+op=list latencia ms: p50=35.3 p95=65.3 p99=150.8 max=275.4
+op=progress requisicoes=7100 req/s=236.4 erros=0 (0.00%)
+op=progress latencia ms: p50=40.9 p95=82.8 p99=199.0 max=281.6
+op=stats requisicoes=3677 req/s=122.4 erros=0 (0.00%)
+op=stats latencia ms: p50=28.3 p95=32.6 p99=37.3 max=59.6
+consistencia: patch_200=7100 eventos_no_stats=7100 atraso_ate_alcancar=0.0s
+### client=loadgen scenario=mixed vus=50 rep=3 start=15:29:17
+setup ok: loadtest-1796311757215458379@teste.local com 20 livros
+cenario=mixed vus=50 duracao=30.0s
+requisicoes=33078 req/s=1101.5 erros=0 (0.00%)
+latencia ms: p50=36.0 p95=101.8 p99=248.5 max=382.9
+op=list requisicoes=23311 req/s=776.3 erros=0 (0.00%)
+op=list latencia ms: p50=35.6 p95=101.1 p99=248.6 max=375.4
+op=progress requisicoes=6519 req/s=217.1 erros=0 (0.00%)
+op=progress latencia ms: p50=41.3 p95=124.4 p99=264.4 max=382.9
+op=stats requisicoes=3248 req/s=108.2 erros=0 (0.00%)
+op=stats latencia ms: p50=28.3 p95=32.4 p99=33.5 max=88.7
+consistencia: patch_200=6519 eventos_no_stats=6519 atraso_ate_alcancar=0.0s
+### client=loadgen scenario=mixed vus=100 rep=1 start=15:29:52
+setup ok: loadtest-1796311792468328608@teste.local com 20 livros
+cenario=mixed vus=100 duracao=30.1s
+requisicoes=36175 req/s=1203.1 erros=0 (0.00%)
+latencia ms: p50=76.1 p95=158.7 p99=248.9 max=379.8
+op=list requisicoes=25294 req/s=841.2 erros=0 (0.00%)
+op=list latencia ms: p50=75.6 p95=160.6 p99=252.2 max=351.2
+op=progress requisicoes=7287 req/s=242.3 erros=0 (0.00%)
+op=progress latencia ms: p50=81.2 p95=174.8 p99=264.2 max=379.8
+op=stats requisicoes=3594 req/s=119.5 erros=0 (0.00%)
+op=stats latencia ms: p50=29.6 p95=42.3 p99=93.3 max=237.2
+consistencia: patch_200=7287 eventos_no_stats=7287 atraso_ate_alcancar=0.0s
+### client=loadgen scenario=mixed vus=100 rep=2 start=15:30:27
+setup ok: loadtest-1796311827759311222@teste.local com 20 livros
+cenario=mixed vus=100 duracao=30.1s
+requisicoes=37115 req/s=1234.6 erros=0 (0.00%)
+latencia ms: p50=75.8 p95=127.3 p99=244.4 max=548.9
+op=list requisicoes=25937 req/s=862.8 erros=0 (0.00%)
+op=list latencia ms: p50=75.4 p95=129.7 p99=244.3 max=537.0
+op=progress requisicoes=7467 req/s=248.4 erros=0 (0.00%)
+op=progress latencia ms: p50=80.9 p95=157.1 p99=261.0 max=548.9
+op=stats requisicoes=3711 req/s=123.4 erros=0 (0.00%)
+op=stats latencia ms: p50=28.3 p95=32.4 p99=33.4 max=42.0
+consistencia: patch_200=7467 eventos_no_stats=7467 atraso_ate_alcancar=0.0s
+### client=loadgen scenario=mixed vus=100 rep=3 start=15:31:03
+setup ok: loadtest-1796311863051481411@teste.local com 20 livros
+cenario=mixed vus=100 duracao=30.1s
+requisicoes=38418 req/s=1276.4 erros=0 (0.00%)
+latencia ms: p50=76.5 p95=118.7 p99=159.2 max=270.2
+op=list requisicoes=26896 req/s=893.6 erros=0 (0.00%)
+op=list latencia ms: p50=76.1 p95=118.9 p99=158.2 max=258.3
+op=progress requisicoes=7663 req/s=254.6 erros=0 (0.00%)
+op=progress latencia ms: p50=81.8 p95=129.2 p99=168.8 max=270.2
+op=stats requisicoes=3859 req/s=128.2 erros=0 (0.00%)
+op=stats latencia ms: p50=28.5 p95=32.3 p99=33.6 max=40.1
+consistencia: patch_200=7663 eventos_no_stats=7663 atraso_ate_alcancar=0.0s
+### client=loadgen scenario=mixed vus=200 rep=1 start=15:31:38
+setup ok: loadtest-1796311898385022570@teste.local com 20 livros
+cenario=mixed vus=200 duracao=30.2s
+requisicoes=38135 req/s=1262.5 erros=0 (0.00%)
+latencia ms: p50=156.4 p95=237.6 p99=426.5 max=618.3
+op=list requisicoes=26604 req/s=880.8 erros=0 (0.00%)
+op=list latencia ms: p50=156.4 p95=241.7 p99=426.0 max=495.4
+op=progress requisicoes=7722 req/s=255.6 erros=0 (0.00%)
+op=progress latencia ms: p50=162.4 p95=258.2 p99=451.8 max=618.3
+op=stats requisicoes=3809 req/s=126.1 erros=0 (0.00%)
+op=stats latencia ms: p50=29.0 p95=32.9 p99=40.6 max=88.3
+consistencia: patch_200=7722 eventos_no_stats=7722 atraso_ate_alcancar=0.0s
+### client=loadgen scenario=mixed vus=200 rep=2 start=15:44:03
+setup ok: loadtest-1796312643289839422@teste.local com 20 livros
+cenario=mixed vus=200 duracao=30.2s
+requisicoes=37728 req/s=1248.6 erros=0 (0.00%)
+latencia ms: p50=157.6 p95=239.6 p99=365.5 max=455.5
+op=list requisicoes=26340 req/s=871.7 erros=0 (0.00%)
+op=list latencia ms: p50=158.7 p95=243.3 p99=401.6 max=444.8
+op=progress requisicoes=7608 req/s=251.8 erros=0 (0.00%)
+op=progress latencia ms: p50=166.3 p95=263.3 p99=403.9 max=455.5
+op=stats requisicoes=3780 req/s=125.1 erros=0 (0.00%)
+op=stats latencia ms: p50=28.9 p95=32.4 p99=34.2 max=56.5
+consistencia: patch_200=7608 eventos_no_stats=7608 atraso_ate_alcancar=0.0s
+### client=loadgen scenario=mixed vus=200 rep=3 start=15:44:38
+setup ok: loadtest-1796312678733872906@teste.local com 20 livros
+cenario=mixed vus=200 duracao=30.1s
+requisicoes=37899 req/s=1257.3 erros=0 (0.00%)
+latencia ms: p50=156.2 p95=255.9 p99=370.3 max=481.5
+op=list requisicoes=26375 req/s=875.0 erros=0 (0.00%)
+op=list latencia ms: p50=156.6 p95=262.8 p99=371.6 max=402.3
+op=progress requisicoes=7691 req/s=255.2 erros=0 (0.00%)
+op=progress latencia ms: p50=162.5 p95=272.2 p99=382.7 max=481.5
+op=stats requisicoes=3833 req/s=127.2 erros=0 (0.00%)
+op=stats latencia ms: p50=28.6 p95=33.0 p99=47.9 max=101.5
+consistencia: patch_200=7691 eventos_no_stats=7691 atraso_ate_alcancar=0.0s
+### fim 15:45:14

@@ -1,0 +1,796 @@
+15:15:31
+biblioteca-stats-1 cpu=0.00% mem=17.09MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.00% mem=161MiB / 909.5MiB
+15:15:34
+biblioteca-stats-1 cpu=3.50% mem=17.32MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.41% mem=161.1MiB / 909.5MiB
+15:15:36
+biblioteca-stats-1 cpu=5.95% mem=17.36MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.44% mem=161.3MiB / 909.5MiB
+15:15:38
+biblioteca-stats-1 cpu=3.32% mem=17.57MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.54% mem=161.1MiB / 909.5MiB
+15:15:40
+biblioteca-stats-1 cpu=3.39% mem=17.35MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.53% mem=161.3MiB / 909.5MiB
+15:15:42
+biblioteca-stats-1 cpu=3.29% mem=17.32MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.48% mem=161.5MiB / 909.5MiB
+15:15:44
+biblioteca-stats-1 cpu=3.38% mem=17.48MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.58% mem=161.4MiB / 909.5MiB
+15:15:46
+biblioteca-stats-1 cpu=6.03% mem=17.59MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.58% mem=161.2MiB / 909.5MiB
+15:15:48
+biblioteca-stats-1 cpu=3.65% mem=17.69MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.59% mem=161.4MiB / 909.5MiB
+15:15:50
+biblioteca-stats-1 cpu=3.36% mem=17.41MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.46% mem=161.4MiB / 909.5MiB
+15:15:52
+biblioteca-stats-1 cpu=3.43% mem=17.49MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.52% mem=161.3MiB / 909.5MiB
+15:15:54
+biblioteca-stats-1 cpu=3.26% mem=17.72MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.48% mem=161.2MiB / 909.5MiB
+15:15:56
+biblioteca-stats-1 cpu=5.75% mem=17.49MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.58% mem=161.1MiB / 909.5MiB
+15:15:58
+biblioteca-stats-1 cpu=4.02% mem=17.62MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=5.95% mem=163.6MiB / 909.5MiB
+15:16:00
+biblioteca-stats-1 cpu=15.18% mem=17.61MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.27% mem=161.3MiB / 909.5MiB
+15:16:02
+biblioteca-stats-1 cpu=3.49% mem=17.36MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.96% mem=161.5MiB / 909.5MiB
+15:16:04
+biblioteca-stats-1 cpu=0.07% mem=17.61MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.12% mem=161.4MiB / 909.5MiB
+15:16:06
+biblioteca-stats-1 cpu=2.68% mem=17.46MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.10% mem=161.2MiB / 909.5MiB
+15:16:08
+biblioteca-stats-1 cpu=1.35% mem=17.46MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=1.34% mem=161.5MiB / 909.5MiB
+15:16:10
+biblioteca-stats-1 cpu=3.62% mem=17.45MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=1.00% mem=161.5MiB / 909.5MiB
+15:16:12
+biblioteca-stats-1 cpu=3.51% mem=17.43MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.98% mem=161.3MiB / 909.5MiB
+15:16:14
+biblioteca-stats-1 cpu=3.28% mem=17.66MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=1.59% mem=161.4MiB / 909.5MiB
+15:16:16
+biblioteca-stats-1 cpu=5.95% mem=17.46MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.96% mem=161.5MiB / 909.5MiB
+15:16:18
+biblioteca-stats-1 cpu=3.37% mem=17.41MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.98% mem=161.4MiB / 909.5MiB
+15:16:20
+biblioteca-stats-1 cpu=3.58% mem=17.62MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.96% mem=161.5MiB / 909.5MiB
+15:16:22
+biblioteca-stats-1 cpu=3.43% mem=17.55MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.97% mem=161.3MiB / 909.5MiB
+15:16:24
+biblioteca-stats-1 cpu=3.31% mem=17.79MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.96% mem=161.1MiB / 909.5MiB
+15:16:26
+biblioteca-stats-1 cpu=6.08% mem=17.59MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=1.04% mem=161.3MiB / 909.5MiB
+15:16:28
+biblioteca-stats-1 cpu=3.51% mem=17.58MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.97% mem=161.4MiB / 909.5MiB
+15:16:30
+biblioteca-stats-1 cpu=3.40% mem=17.58MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.96% mem=161.5MiB / 909.5MiB
+15:16:32
+biblioteca-stats-1 cpu=3.44% mem=17.57MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=1.56% mem=161.4MiB / 909.5MiB
+15:16:34
+biblioteca-stats-1 cpu=3.55% mem=17.55MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=1.02% mem=161.3MiB / 909.5MiB
+15:16:36
+biblioteca-stats-1 cpu=6.21% mem=17.45MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=1.01% mem=161.5MiB / 909.5MiB
+15:16:38
+biblioteca-stats-1 cpu=2.73% mem=17.7MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.80% mem=161.4MiB / 909.5MiB
+15:16:40
+biblioteca-stats-1 cpu=0.00% mem=17.31MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.08% mem=161.6MiB / 909.5MiB
+15:16:42
+biblioteca-stats-1 cpu=0.00% mem=17.31MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.11% mem=161.4MiB / 909.5MiB
+15:16:44
+biblioteca-stats-1 cpu=4.47% mem=17.51MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=2.16% mem=161.2MiB / 909.5MiB
+15:16:46
+biblioteca-stats-1 cpu=6.02% mem=17.53MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.56% mem=161.4MiB / 909.5MiB
+15:16:48
+biblioteca-stats-1 cpu=3.23% mem=17.53MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.53% mem=161.3MiB / 909.5MiB
+15:16:50
+biblioteca-stats-1 cpu=3.30% mem=17.53MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.53% mem=161.4MiB / 909.5MiB
+15:16:52
+biblioteca-stats-1 cpu=3.71% mem=17.53MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=5.21% mem=161.5MiB / 909.5MiB
+15:16:54
+biblioteca-stats-1 cpu=3.40% mem=17.53MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.60% mem=161.3MiB / 909.5MiB
+15:16:56
+biblioteca-stats-1 cpu=6.06% mem=17.62MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.62% mem=161.2MiB / 909.5MiB
+15:16:58
+biblioteca-stats-1 cpu=8.40% mem=17.62MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.94% mem=161.2MiB / 909.5MiB
+15:17:00
+biblioteca-stats-1 cpu=7.05% mem=17.58MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=11.62% mem=161.3MiB / 909.5MiB
+15:17:02
+biblioteca-stats-1 cpu=3.26% mem=17.56MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.76% mem=161.3MiB / 909.5MiB
+15:17:04
+biblioteca-stats-1 cpu=3.48% mem=17.78MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.69% mem=161.4MiB / 909.5MiB
+15:17:06
+biblioteca-stats-1 cpu=6.20% mem=17.55MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.58% mem=161.3MiB / 909.5MiB
+15:17:08
+biblioteca-stats-1 cpu=3.36% mem=17.4MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.62% mem=161.3MiB / 909.5MiB
+15:17:10
+biblioteca-stats-1 cpu=3.43% mem=17.64MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.65% mem=161.4MiB / 909.5MiB
+15:17:12
+biblioteca-stats-1 cpu=3.55% mem=17.66MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.52% mem=161.3MiB / 909.5MiB
+15:17:14
+biblioteca-stats-1 cpu=0.00% mem=17.39MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.17% mem=161.5MiB / 909.5MiB
+15:17:16
+biblioteca-stats-1 cpu=2.69% mem=17.62MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=3.62% mem=161.4MiB / 909.5MiB
+15:17:18
+biblioteca-stats-1 cpu=0.02% mem=17.62MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=3.75% mem=161.5MiB / 909.5MiB
+15:17:20
+biblioteca-stats-1 cpu=23.90% mem=17.79MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=11.42% mem=161.5MiB / 909.5MiB
+15:17:22
+biblioteca-stats-1 cpu=24.76% mem=17.55MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=11.67% mem=161.7MiB / 909.5MiB
+15:17:24
+biblioteca-stats-1 cpu=23.72% mem=17.7MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=8.45% mem=162.8MiB / 909.5MiB
+15:17:26
+biblioteca-stats-1 cpu=26.60% mem=17.93MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.05% mem=161.5MiB / 909.5MiB
+15:17:28
+biblioteca-stats-1 cpu=24.56% mem=17.98MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.21% mem=161.5MiB / 909.5MiB
+15:17:30
+biblioteca-stats-1 cpu=23.92% mem=17.61MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=6.80% mem=161.6MiB / 909.5MiB
+15:17:32
+biblioteca-stats-1 cpu=24.86% mem=17.95MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=8.87% mem=161.5MiB / 909.5MiB
+15:17:34
+biblioteca-stats-1 cpu=25.49% mem=17.89MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.68% mem=161.4MiB / 909.5MiB
+15:17:36
+biblioteca-stats-1 cpu=26.95% mem=17.87MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.10% mem=161.4MiB / 909.5MiB
+15:17:38
+biblioteca-stats-1 cpu=24.23% mem=18.03MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.16% mem=161.6MiB / 909.5MiB
+15:17:40
+biblioteca-stats-1 cpu=24.15% mem=17.91MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.06% mem=161.5MiB / 909.5MiB
+15:17:42
+biblioteca-stats-1 cpu=26.34% mem=17.86MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.82% mem=161.3MiB / 909.5MiB
+15:17:44
+biblioteca-stats-1 cpu=24.51% mem=17.86MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.18% mem=161.4MiB / 909.5MiB
+15:17:46
+biblioteca-stats-1 cpu=27.41% mem=17.97MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.28% mem=161.4MiB / 909.5MiB
+15:17:48
+biblioteca-stats-1 cpu=24.62% mem=17.88MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.06% mem=161.6MiB / 909.5MiB
+15:17:50
+biblioteca-stats-1 cpu=0.00% mem=17.88MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.11% mem=161.6MiB / 909.5MiB
+15:17:52
+biblioteca-stats-1 cpu=0.00% mem=17.88MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.66% mem=161.3MiB / 909.5MiB
+15:17:54
+biblioteca-stats-1 cpu=16.90% mem=17.87MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=6.08% mem=161.6MiB / 909.5MiB
+15:17:56
+biblioteca-stats-1 cpu=27.37% mem=17.8MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.62% mem=161.5MiB / 909.5MiB
+15:17:58
+biblioteca-stats-1 cpu=29.66% mem=17.97MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=16.89% mem=161.5MiB / 909.5MiB
+15:18:00
+biblioteca-stats-1 cpu=156.34% mem=18.11MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=203.97% mem=161.5MiB / 909.5MiB
+15:18:03
+biblioteca-stats-1 cpu=24.39% mem=18.01MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=11.55% mem=161.8MiB / 909.5MiB
+15:18:05
+biblioteca-stats-1 cpu=25.10% mem=17.96MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=11.31% mem=161.6MiB / 909.5MiB
+15:18:07
+biblioteca-stats-1 cpu=24.07% mem=18.12MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=11.16% mem=161.7MiB / 909.5MiB
+15:18:09
+biblioteca-stats-1 cpu=25.32% mem=18.07MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=11.83% mem=161.6MiB / 909.5MiB
+15:18:11
+biblioteca-stats-1 cpu=23.77% mem=18.07MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=11.39% mem=161.4MiB / 909.5MiB
+15:18:13
+biblioteca-stats-1 cpu=25.53% mem=18.18MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=9.35% mem=162.8MiB / 909.5MiB
+15:18:15
+biblioteca-stats-1 cpu=23.59% mem=18.28MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=6.96% mem=161.6MiB / 909.5MiB
+15:18:17
+biblioteca-stats-1 cpu=24.20% mem=18.09MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.19% mem=161.4MiB / 909.5MiB
+15:18:19
+biblioteca-stats-1 cpu=24.59% mem=18.07MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.57% mem=161.5MiB / 909.5MiB
+15:18:21
+biblioteca-stats-1 cpu=23.92% mem=18.16MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.11% mem=161.6MiB / 909.5MiB
+15:18:23
+biblioteca-stats-1 cpu=24.43% mem=18.09MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.29% mem=161.7MiB / 909.5MiB
+15:18:25
+biblioteca-stats-1 cpu=0.00% mem=18.09MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.03% mem=161.6MiB / 909.5MiB
+15:18:27
+biblioteca-stats-1 cpu=0.00% mem=17.91MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.02% mem=161.5MiB / 909.5MiB
+15:18:29
+biblioteca-stats-1 cpu=0.00% mem=17.81MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.02% mem=161.5MiB / 909.5MiB
+15:18:31
+biblioteca-stats-1 cpu=24.81% mem=17.89MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.32% mem=161.8MiB / 909.5MiB
+15:18:33
+biblioteca-stats-1 cpu=25.16% mem=18.16MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.50% mem=161.4MiB / 909.5MiB
+15:18:35
+biblioteca-stats-1 cpu=23.93% mem=18.21MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.22% mem=161.7MiB / 909.5MiB
+15:18:37
+biblioteca-stats-1 cpu=23.80% mem=18.23MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=6.91% mem=161.7MiB / 909.5MiB
+15:18:39
+biblioteca-stats-1 cpu=24.29% mem=18.33MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.04% mem=161.6MiB / 909.5MiB
+15:18:41
+biblioteca-stats-1 cpu=24.36% mem=18.3MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=6.97% mem=161.6MiB / 909.5MiB
+15:18:43
+biblioteca-stats-1 cpu=25.14% mem=18.21MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.34% mem=161.5MiB / 909.5MiB
+15:18:45
+biblioteca-stats-1 cpu=24.69% mem=18.19MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.06% mem=161.6MiB / 909.5MiB
+15:18:47
+biblioteca-stats-1 cpu=24.23% mem=18.15MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.26% mem=161.5MiB / 909.5MiB
+15:18:49
+biblioteca-stats-1 cpu=24.34% mem=18.2MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=7.06% mem=161.5MiB / 909.5MiB
+15:18:51
+biblioteca-stats-1 cpu=23.90% mem=18.34MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=6.91% mem=161.4MiB / 909.5MiB
+15:18:53
+biblioteca-stats-1 cpu=24.26% mem=18.43MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=8.75% mem=161.5MiB / 909.5MiB
+15:18:55
+biblioteca-stats-1 cpu=23.60% mem=18.21MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=11.10% mem=161.4MiB / 909.5MiB
+15:18:57
+biblioteca-stats-1 cpu=23.42% mem=18.38MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=11.58% mem=161.5MiB / 909.5MiB
+15:18:59
+biblioteca-stats-1 cpu=29.96% mem=18.32MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=14.85% mem=161.6MiB / 909.5MiB
+15:19:01
+biblioteca-stats-1 cpu=0.00% mem=18.32MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=3.60% mem=161.3MiB / 909.5MiB
+15:19:03
+biblioteca-stats-1 cpu=0.04% mem=18.32MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=3.49% mem=161.6MiB / 909.5MiB
+15:19:05
+biblioteca-stats-1 cpu=60.68% mem=18.44MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=27.18% mem=161.5MiB / 909.5MiB
+15:19:07
+biblioteca-stats-1 cpu=79.10% mem=18.42MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=35.46% mem=161.6MiB / 909.5MiB
+15:19:09
+biblioteca-stats-1 cpu=61.08% mem=18.46MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=26.72% mem=161.6MiB / 909.5MiB
+15:19:11
+biblioteca-stats-1 cpu=79.84% mem=18.48MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=36.52% mem=161.6MiB / 909.5MiB
+15:19:13
+biblioteca-stats-1 cpu=54.23% mem=18.61MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=23.66% mem=161.6MiB / 909.5MiB
+15:19:15
+biblioteca-stats-1 cpu=75.21% mem=18.61MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=33.54% mem=161.5MiB / 909.5MiB
+15:19:17
+biblioteca-stats-1 cpu=51.88% mem=18.88MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=23.32% mem=161.5MiB / 909.5MiB
+15:19:19
+biblioteca-stats-1 cpu=75.73% mem=18.75MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=34.03% mem=161.3MiB / 909.5MiB
+15:19:21
+biblioteca-stats-1 cpu=54.13% mem=18.67MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=21.73% mem=161.8MiB / 909.5MiB
+15:19:23
+biblioteca-stats-1 cpu=74.66% mem=18.57MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=27.81% mem=161.6MiB / 909.5MiB
+15:19:25
+biblioteca-stats-1 cpu=57.34% mem=18.57MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=18.83% mem=161.5MiB / 909.5MiB
+15:19:27
+biblioteca-stats-1 cpu=67.63% mem=18.31MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=24.32% mem=161.6MiB / 909.5MiB
+15:19:29
+biblioteca-stats-1 cpu=55.78% mem=18.59MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=19.30% mem=161.6MiB / 909.5MiB
+15:19:31
+biblioteca-stats-1 cpu=65.91% mem=18.52MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=23.30% mem=161.7MiB / 909.5MiB
+15:19:33
+biblioteca-stats-1 cpu=55.25% mem=18.64MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=19.16% mem=161.6MiB / 909.5MiB
+15:19:35
+biblioteca-stats-1 cpu=1.59% mem=18.59MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.56% mem=161.7MiB / 909.5MiB
+15:19:37
+biblioteca-stats-1 cpu=0.00% mem=18.36MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.02% mem=161.2MiB / 909.5MiB
+15:19:39
+biblioteca-stats-1 cpu=0.00% mem=18.24MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.00% mem=161.3MiB / 909.5MiB
+15:19:41
+biblioteca-stats-1 cpu=83.53% mem=18.41MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=30.67% mem=161.3MiB / 909.5MiB
+15:19:43
+biblioteca-stats-1 cpu=67.94% mem=18.75MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=24.21% mem=161.6MiB / 909.5MiB
+15:19:45
+biblioteca-stats-1 cpu=58.98% mem=18.83MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=20.56% mem=161.6MiB / 909.5MiB
+15:19:47
+biblioteca-stats-1 cpu=64.95% mem=18.7MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=22.15% mem=161.5MiB / 909.5MiB
+15:19:49
+biblioteca-stats-1 cpu=59.66% mem=18.99MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=20.61% mem=161.8MiB / 909.5MiB
+15:19:51
+biblioteca-stats-1 cpu=62.04% mem=18.76MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=26.77% mem=161.6MiB / 909.5MiB
+15:19:53
+biblioteca-stats-1 cpu=59.93% mem=18.54MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=25.27% mem=161.4MiB / 909.5MiB
+15:19:55
+biblioteca-stats-1 cpu=60.70% mem=18.77MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=26.12% mem=161.5MiB / 909.5MiB
+15:19:57
+biblioteca-stats-1 cpu=60.09% mem=18.82MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=25.53% mem=161.5MiB / 909.5MiB
+15:19:59
+biblioteca-stats-1 cpu=159.04% mem=19.02MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=85.46% mem=161.7MiB / 909.5MiB
+15:20:02
+biblioteca-stats-1 cpu=80.46% mem=18.62MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=36.92% mem=161.4MiB / 909.5MiB
+15:20:04
+biblioteca-stats-1 cpu=54.64% mem=18.59MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=24.71% mem=161.7MiB / 909.5MiB
+15:20:06
+biblioteca-stats-1 cpu=52.68% mem=18.61MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=23.39% mem=161.6MiB / 909.5MiB
+15:20:08
+biblioteca-stats-1 cpu=54.08% mem=18.83MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=23.27% mem=161.6MiB / 909.5MiB
+15:20:10
+biblioteca-stats-1 cpu=79.50% mem=18.61MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=35.67% mem=161.7MiB / 909.5MiB
+15:20:12
+biblioteca-stats-1 cpu=0.00% mem=18.61MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=1.61% mem=162.9MiB / 909.5MiB
+15:20:14
+biblioteca-stats-1 cpu=0.00% mem=18.61MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.59% mem=161.4MiB / 909.5MiB
+15:20:16
+biblioteca-stats-1 cpu=62.15% mem=18.63MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=24.07% mem=161.7MiB / 909.5MiB
+15:20:18
+biblioteca-stats-1 cpu=82.69% mem=18.74MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=30.45% mem=161.5MiB / 909.5MiB
+15:20:20
+biblioteca-stats-1 cpu=66.20% mem=18.46MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=23.13% mem=161.5MiB / 909.5MiB
+15:20:22
+biblioteca-stats-1 cpu=63.58% mem=18.91MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=21.85% mem=161.8MiB / 909.5MiB
+15:20:24
+biblioteca-stats-1 cpu=52.98% mem=18.7MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=17.68% mem=161.7MiB / 909.5MiB
+15:20:26
+biblioteca-stats-1 cpu=64.93% mem=18.67MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=22.57% mem=161.6MiB / 909.5MiB
+15:20:28
+biblioteca-stats-1 cpu=53.16% mem=18.58MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=18.76% mem=161.8MiB / 909.5MiB
+15:20:30
+biblioteca-stats-1 cpu=60.87% mem=18.67MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=20.73% mem=161.5MiB / 909.5MiB
+15:20:32
+biblioteca-stats-1 cpu=55.60% mem=18.64MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=20.07% mem=161.6MiB / 909.5MiB
+15:20:34
+biblioteca-stats-1 cpu=58.57% mem=18.78MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=20.55% mem=161.7MiB / 909.5MiB
+15:20:36
+biblioteca-stats-1 cpu=53.36% mem=18.72MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=17.94% mem=161.4MiB / 909.5MiB
+15:20:38
+biblioteca-stats-1 cpu=52.33% mem=18.77MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=20.87% mem=161.5MiB / 909.5MiB
+15:20:40
+biblioteca-stats-1 cpu=51.12% mem=18.75MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=22.12% mem=161.5MiB / 909.5MiB
+15:20:42
+biblioteca-stats-1 cpu=60.89% mem=18.56MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=26.02% mem=161.5MiB / 909.5MiB
+15:20:44
+biblioteca-stats-1 cpu=52.80% mem=18.68MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=22.25% mem=161.2MiB / 909.5MiB
+15:20:46
+biblioteca-stats-1 cpu=1.73% mem=18.8MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=4.18% mem=161.3MiB / 909.5MiB
+15:20:48
+biblioteca-stats-1 cpu=0.02% mem=18.84MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=3.53% mem=161.5MiB / 909.5MiB
+15:20:50
+biblioteca-stats-1 cpu=0.00% mem=18.64MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=3.42% mem=161.3MiB / 909.5MiB
+15:20:52
+biblioteca-stats-1 cpu=104.55% mem=19.43MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=50.52% mem=161.3MiB / 909.5MiB
+15:20:54
+biblioteca-stats-1 cpu=96.51% mem=19.03MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=41.42% mem=161.2MiB / 909.5MiB
+15:20:56
+biblioteca-stats-1 cpu=78.13% mem=18.93MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=34.42% mem=161.1MiB / 909.5MiB
+15:20:58
+biblioteca-stats-1 cpu=110.47% mem=19.69MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=53.80% mem=161.3MiB / 909.5MiB
+15:21:00
+biblioteca-stats-1 cpu=101.47% mem=19.51MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=49.68% mem=161.2MiB / 909.5MiB
+15:21:02
+biblioteca-stats-1 cpu=92.59% mem=18.7MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=37.28% mem=163.1MiB / 909.5MiB
+15:21:04
+biblioteca-stats-1 cpu=72.16% mem=19.24MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=26.79% mem=161MiB / 909.5MiB
+15:21:06
+biblioteca-stats-1 cpu=93.95% mem=19.19MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=34.52% mem=161MiB / 909.5MiB
+15:21:08
+biblioteca-stats-1 cpu=76.97% mem=19.44MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=27.91% mem=161.2MiB / 909.5MiB
+15:21:10
+biblioteca-stats-1 cpu=111.16% mem=19.26MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=43.65% mem=160.9MiB / 909.5MiB
+15:21:12
+biblioteca-stats-1 cpu=82.22% mem=19.34MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=30.45% mem=160.9MiB / 909.5MiB
+15:21:14
+biblioteca-stats-1 cpu=100.23% mem=19.37MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=39.15% mem=161MiB / 909.5MiB
+15:21:16
+biblioteca-stats-1 cpu=79.32% mem=19.27MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=28.89% mem=160.9MiB / 909.5MiB
+15:21:18
+biblioteca-stats-1 cpu=112.34% mem=19.27MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=41.72% mem=161.1MiB / 909.5MiB
+15:21:20
+biblioteca-stats-1 cpu=84.80% mem=19.3MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=31.63% mem=161.2MiB / 909.5MiB
+15:21:22
+biblioteca-stats-1 cpu=0.00% mem=18.76MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.02% mem=161.2MiB / 909.5MiB
+15:21:24
+biblioteca-stats-1 cpu=0.00% mem=18.64MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.00% mem=160.9MiB / 909.5MiB
+15:21:26
+biblioteca-stats-1 cpu=81.49% mem=19.63MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=31.04% mem=160.9MiB / 909.5MiB
+15:21:28
+biblioteca-stats-1 cpu=107.78% mem=19.53MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=41.86% mem=161.2MiB / 909.5MiB
+15:21:30
+biblioteca-stats-1 cpu=90.97% mem=19.34MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=40.92% mem=161.1MiB / 909.5MiB
+15:21:32
+biblioteca-stats-1 cpu=81.53% mem=19.31MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=37.73% mem=161.1MiB / 909.5MiB
+15:21:34
+biblioteca-stats-1 cpu=91.46% mem=19.61MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=43.24% mem=161.2MiB / 909.5MiB
+15:21:36
+biblioteca-stats-1 cpu=76.81% mem=19.33MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=32.84% mem=161.2MiB / 909.5MiB
+15:21:38
+biblioteca-stats-1 cpu=85.69% mem=19.58MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=36.40% mem=161.1MiB / 909.5MiB
+15:21:40
+biblioteca-stats-1 cpu=72.79% mem=19.04MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=32.24% mem=161MiB / 909.5MiB
+15:21:42
+biblioteca-stats-1 cpu=87.80% mem=21.14MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=41.82% mem=161.1MiB / 909.5MiB
+15:21:44
+biblioteca-stats-1 cpu=80.01% mem=19.36MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=34.64% mem=160.9MiB / 909.5MiB
+15:21:46
+biblioteca-stats-1 cpu=94.22% mem=19.58MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=40.04% mem=163.8MiB / 909.5MiB
+15:21:48
+biblioteca-stats-1 cpu=80.35% mem=19.35MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=27.56% mem=160.9MiB / 909.5MiB
+15:21:50
+biblioteca-stats-1 cpu=73.60% mem=19.12MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=26.19% mem=160.9MiB / 909.5MiB
+15:21:52
+biblioteca-stats-1 cpu=69.38% mem=19.39MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=26.00% mem=161MiB / 909.5MiB
+15:21:54
+biblioteca-stats-1 cpu=87.29% mem=19.2MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=34.25% mem=161.1MiB / 909.5MiB
+15:21:56
+biblioteca-stats-1 cpu=3.73% mem=19.12MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=1.40% mem=160.8MiB / 909.5MiB
+15:21:58
+biblioteca-stats-1 cpu=4.41% mem=19.4MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.03% mem=160.9MiB / 909.5MiB
+15:22:01
+biblioteca-stats-1 cpu=0.00% mem=19.4MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.00% mem=160.8MiB / 909.5MiB
+15:22:03
+biblioteca-stats-1 cpu=109.00% mem=19.4MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=47.33% mem=161.1MiB / 909.5MiB
+15:22:05
+biblioteca-stats-1 cpu=87.53% mem=19.26MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=31.80% mem=160.9MiB / 909.5MiB
+15:22:07
+biblioteca-stats-1 cpu=84.14% mem=18.82MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=31.05% mem=161MiB / 909.5MiB
+15:22:09
+biblioteca-stats-1 cpu=86.16% mem=19.37MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=32.12% mem=161.1MiB / 909.5MiB
+15:22:11
+biblioteca-stats-1 cpu=81.01% mem=19.89MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=36.10% mem=161MiB / 909.5MiB
+15:22:13
+biblioteca-stats-1 cpu=83.77% mem=19.39MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=37.58% mem=160.9MiB / 909.5MiB
+15:22:15
+biblioteca-stats-1 cpu=82.85% mem=20.13MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=37.36% mem=160.9MiB / 909.5MiB
+15:22:17
+biblioteca-stats-1 cpu=85.47% mem=19.39MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=37.70% mem=160.9MiB / 909.5MiB
+15:22:19
+biblioteca-stats-1 cpu=87.98% mem=19.56MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=37.07% mem=160.9MiB / 909.5MiB
+15:22:21
+biblioteca-stats-1 cpu=90.64% mem=19.37MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=40.60% mem=164.5MiB / 909.5MiB
+15:22:23
+biblioteca-stats-1 cpu=81.04% mem=19.78MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=34.70% mem=164.4MiB / 909.5MiB
+15:22:25
+biblioteca-stats-1 cpu=81.19% mem=19.38MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=35.40% mem=164.3MiB / 909.5MiB
+15:22:27
+biblioteca-stats-1 cpu=81.75% mem=19.65MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=34.99% mem=164.5MiB / 909.5MiB
+15:22:29
+biblioteca-stats-1 cpu=93.27% mem=19.52MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=36.36% mem=167MiB / 909.5MiB
+15:22:31
+biblioteca-stats-1 cpu=80.81% mem=19MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=29.86% mem=164.3MiB / 909.5MiB
+15:22:33
+biblioteca-stats-1 cpu=0.05% mem=18.9MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.02% mem=164.4MiB / 909.5MiB
+15:22:35
+biblioteca-stats-1 cpu=0.00% mem=18.9MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.00% mem=164.3MiB / 909.5MiB
+15:22:37
+biblioteca-stats-1 cpu=86.31% mem=25.16MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=34.46% mem=164.5MiB / 909.5MiB
+15:22:39
+biblioteca-stats-1 cpu=107.24% mem=20.84MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=44.21% mem=164.5MiB / 909.5MiB
+15:22:41
+biblioteca-stats-1 cpu=111.62% mem=21.5MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=47.02% mem=164.8MiB / 909.5MiB
+15:22:43
+biblioteca-stats-1 cpu=105.19% mem=21.67MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=40.48% mem=164.7MiB / 909.5MiB
+15:22:45
+biblioteca-stats-1 cpu=112.72% mem=20.77MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=44.58% mem=165.1MiB / 909.5MiB
+15:22:47
+biblioteca-stats-1 cpu=111.13% mem=21.11MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=41.75% mem=165MiB / 909.5MiB
+15:22:49
+biblioteca-stats-1 cpu=105.32% mem=14.44MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=38.45% mem=165.1MiB / 909.5MiB
+15:22:51
+biblioteca-stats-1 cpu=100.06% mem=15MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=40.21% mem=164.9MiB / 909.5MiB
+15:22:53
+biblioteca-stats-1 cpu=102.01% mem=14.8MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=43.18% mem=165.2MiB / 909.5MiB
+15:22:55
+biblioteca-stats-1 cpu=96.43% mem=14.62MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=43.45% mem=165.2MiB / 909.5MiB
+15:22:57
+biblioteca-stats-1 cpu=108.43% mem=19.64MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=49.33% mem=165MiB / 909.5MiB
+15:22:59
+biblioteca-stats-1 cpu=124.27% mem=20.5MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=58.72% mem=164.9MiB / 909.5MiB
+15:23:01
+biblioteca-stats-1 cpu=106.44% mem=19.03MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=48.23% mem=165.2MiB / 909.5MiB
+15:23:03
+biblioteca-stats-1 cpu=95.37% mem=16.3MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=42.30% mem=165.1MiB / 909.5MiB
+15:23:05
+biblioteca-stats-1 cpu=108.27% mem=19.51MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=48.80% mem=167MiB / 909.5MiB
+15:23:07
+biblioteca-stats-1 cpu=0.04% mem=17.05MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.02% mem=165MiB / 909.5MiB
+15:23:09
+biblioteca-stats-1 cpu=3.16% mem=14.75MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.02% mem=165.1MiB / 909.5MiB
+15:23:11
+biblioteca-stats-1 cpu=0.00% mem=14.75MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.00% mem=164.9MiB / 909.5MiB
+15:23:13
+biblioteca-stats-1 cpu=111.54% mem=17.14MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=46.10% mem=165.2MiB / 909.5MiB
+15:23:15
+biblioteca-stats-1 cpu=102.61% mem=15.15MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=39.68% mem=165.1MiB / 909.5MiB
+15:23:17
+biblioteca-stats-1 cpu=111.08% mem=15.44MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=46.27% mem=165.2MiB / 909.5MiB
+15:23:19
+biblioteca-stats-1 cpu=109.17% mem=14.98MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=39.56% mem=165.3MiB / 909.5MiB
+15:23:21
+biblioteca-stats-1 cpu=113.22% mem=19.38MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=43.93% mem=164.9MiB / 909.5MiB
+15:23:23
+biblioteca-stats-1 cpu=106.91% mem=14.82MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=42.15% mem=165.1MiB / 909.5MiB
+15:23:25
+biblioteca-stats-1 cpu=109.02% mem=15.09MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=48.17% mem=165MiB / 909.5MiB
+15:23:27
+biblioteca-stats-1 cpu=98.91% mem=15.05MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=43.43% mem=165.2MiB / 909.5MiB
+15:23:29
+biblioteca-stats-1 cpu=107.30% mem=19.62MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=47.56% mem=165.2MiB / 909.5MiB
+15:23:31
+biblioteca-stats-1 cpu=99.25% mem=14.88MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=44.45% mem=165MiB / 909.5MiB
+15:23:33
+biblioteca-stats-1 cpu=105.99% mem=15.76MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=46.04% mem=165.1MiB / 909.5MiB
+15:23:35
+biblioteca-stats-1 cpu=96.63% mem=15.48MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=44.18% mem=165.1MiB / 909.5MiB
+15:23:38
+biblioteca-stats-1 cpu=105.41% mem=16.19MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=49.02% mem=165.1MiB / 909.5MiB
+15:23:40
+biblioteca-stats-1 cpu=103.32% mem=16.56MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=43.28% mem=165.1MiB / 909.5MiB
+15:23:42
+biblioteca-stats-1 cpu=99.94% mem=18.76MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=44.63% mem=165MiB / 909.5MiB
+15:23:44
+biblioteca-stats-1 cpu=0.00% mem=18.76MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=3.48% mem=164.9MiB / 909.5MiB
+15:23:46
+biblioteca-stats-1 cpu=0.00% mem=18.76MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=2.58% mem=165.3MiB / 909.5MiB
+15:23:48
+biblioteca-stats-1 cpu=96.62% mem=19.5MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=38.49% mem=165MiB / 909.5MiB
+15:23:50
+biblioteca-stats-1 cpu=114.59% mem=17.15MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=42.99% mem=165.2MiB / 909.5MiB
+15:23:52
+biblioteca-stats-1 cpu=108.36% mem=15.71MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=40.79% mem=165MiB / 909.5MiB
+15:23:54
+biblioteca-stats-1 cpu=106.63% mem=15.07MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=42.39% mem=165.1MiB / 909.5MiB
+15:23:56
+biblioteca-stats-1 cpu=110.96% mem=15.06MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=40.29% mem=165MiB / 909.5MiB
+15:23:58
+biblioteca-stats-1 cpu=120.52% mem=19.35MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=47.83% mem=165.2MiB / 909.5MiB
+15:24:00
+biblioteca-stats-1 cpu=262.98% mem=22.14MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=92.31% mem=165.1MiB / 909.5MiB
+15:24:02
+biblioteca-stats-1 cpu=122.85% mem=17.67MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=50.71% mem=165.2MiB / 909.5MiB
+15:24:04
+biblioteca-stats-1 cpu=102.88% mem=15.56MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=45.76% mem=165.2MiB / 909.5MiB
+15:24:06
+biblioteca-stats-1 cpu=107.74% mem=19.61MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=50.31% mem=165.1MiB / 909.5MiB
+15:24:08
+biblioteca-stats-1 cpu=100.95% mem=14.85MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=47.19% mem=165.3MiB / 909.5MiB
+15:24:10
+biblioteca-stats-1 cpu=105.72% mem=19.71MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=48.97% mem=165.2MiB / 909.5MiB
+15:24:12
+biblioteca-stats-1 cpu=103.54% mem=15.56MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=46.54% mem=165.1MiB / 909.5MiB
+15:24:14
+biblioteca-stats-1 cpu=103.18% mem=20.11MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=48.93% mem=165.1MiB / 909.5MiB
+15:24:16
+biblioteca-stats-1 cpu=107.78% mem=17.65MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=48.58% mem=165.1MiB / 909.5MiB
+15:24:18
+biblioteca-stats-1 cpu=0.05% mem=15.19MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=1.88% mem=166.5MiB / 909.5MiB
+15:24:20
+biblioteca-stats-1 cpu=0.00% mem=15.19MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.00% mem=164.9MiB / 909.5MiB
+15:24:22
+biblioteca-stats-1 cpu=0.00% mem=14.97MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.00% mem=165.2MiB / 909.5MiB
+15:24:24
+biblioteca-stats-1 cpu=0.00% mem=14.96MiB / 909.5MiB
+biblioteca-stats-postgres-1 cpu=0.01% mem=164.8MiB / 909.5MiB
+15:24:26

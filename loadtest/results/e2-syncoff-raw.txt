@@ -1,0 +1,181 @@
+### client=loadgen-syncoff books=20 vus=1 rep=1 start=14:43:56
+setup ok: loadtest-1796309036738708362@teste.local com 20 livros
+cenario=progress vus=1 duracao=30.0s
+requisicoes=15333 req/s=511.1 erros=0 (0.00%)
+latencia ms: p50=1.9 p95=2.4 p99=3.3 max=11.1
+consistencia: patch_200=15333 eventos_no_stats=15333 atraso_ate_alcancar=0.0s
+### client=loadgen-syncoff books=20 vus=1 rep=2 start=14:44:31
+setup ok: loadtest-1796309071926176374@teste.local com 20 livros
+cenario=progress vus=1 duracao=30.0s
+requisicoes=11720 req/s=390.7 erros=0 (0.00%)
+latencia ms: p50=2.1 p95=4.5 p99=5.6 max=10.7
+consistencia: patch_200=11720 eventos_no_stats=11720 atraso_ate_alcancar=1.0s
+### client=loadgen-syncoff books=20 vus=1 rep=3 start=14:45:08
+setup ok: loadtest-1796309108035358143@teste.local com 20 livros
+cenario=progress vus=1 duracao=30.0s
+requisicoes=14999 req/s=500.0 erros=0 (0.00%)
+latencia ms: p50=1.9 p95=2.4 p99=3.3 max=18.9
+consistencia: patch_200=14999 eventos_no_stats=14999 atraso_ate_alcancar=0.0s
+### client=loadgen-syncoff books=20 vus=10 rep=1 start=14:45:43
+setup ok: loadtest-1796309143216431628@teste.local com 20 livros
+cenario=progress vus=10 duracao=30.0s
+requisicoes=23574 req/s=785.6 erros=0 (0.00%)
+latencia ms: p50=9.6 p95=26.4 p99=34.7 max=63.2
+consistencia: patch_200=23574 eventos_no_stats=23574 atraso_ate_alcancar=13.5s
+### client=loadgen-syncoff books=20 vus=10 rep=2 start=14:46:31
+setup ok: loadtest-1796309191929464960@teste.local com 20 livros
+cenario=progress vus=10 duracao=30.0s
+requisicoes=31634 req/s=1054.1 erros=0 (0.00%)
+latencia ms: p50=8.7 p95=15.5 p99=22.8 max=55.8
+consistencia: patch_200=31634 eventos_no_stats=31634 atraso_ate_alcancar=27.7s
+### client=loadgen-syncoff books=20 vus=10 rep=3 start=14:47:34
+setup ok: loadtest-1796309254840708304@teste.local com 20 livros
+cenario=progress vus=10 duracao=30.0s
+requisicoes=34267 req/s=1142.0 erros=0 (0.00%)
+latencia ms: p50=8.4 p95=12.5 p99=16.0 max=25.7
+consistencia: patch_200=34267 eventos_no_stats=34267 atraso_ate_alcancar=33.0s
+### client=loadgen-syncoff books=20 vus=50 rep=1 start=14:48:42
+setup ok: loadtest-1796309322993259932@teste.local com 20 livros
+cenario=progress vus=50 duracao=30.0s
+requisicoes=33488 req/s=1115.2 erros=0 (0.00%)
+latencia ms: p50=42.8 p95=59.5 p99=70.5 max=97.9
+consistencia: patch_200=33488 eventos_no_stats=33488 atraso_ate_alcancar=30.7s
+### client=loadgen-syncoff books=20 vus=50 rep=2 start=14:49:48
+setup ok: loadtest-1796309388903796144@teste.local com 20 livros
+cenario=progress vus=50 duracao=30.0s
+requisicoes=34177 req/s=1138.0 erros=0 (0.00%)
+latencia ms: p50=42.0 p95=59.1 p99=71.9 max=86.7
+consistencia: patch_200=34177 eventos_no_stats=34177 atraso_ate_alcancar=32.5s
+### client=loadgen-syncoff books=20 vus=50 rep=3 start=14:50:56
+setup ok: loadtest-1796309456619592525@teste.local com 20 livros
+cenario=progress vus=50 duracao=30.0s
+requisicoes=34212 req/s=1138.5 erros=0 (0.00%)
+latencia ms: p50=41.7 p95=59.3 p99=77.4 max=177.4
+consistencia: patch_200=34212 eventos_no_stats=34212 atraso_ate_alcancar=31.9s
+### client=loadgen-syncoff books=20 vus=100 rep=1 start=14:52:03
+setup ok: loadtest-1796309523687103843@teste.local com 20 livros
+cenario=progress vus=100 duracao=30.1s
+requisicoes=33401 req/s=1111.4 erros=0 (0.00%)
+latencia ms: p50=85.0 p95=119.9 p99=140.1 max=175.0
+consistencia: patch_200=33401 eventos_no_stats=33401 atraso_ate_alcancar=30.3s
+### client=loadgen-syncoff books=20 vus=100 rep=2 start=14:53:09
+setup ok: loadtest-1796309589244582593@teste.local com 20 livros
+cenario=progress vus=100 duracao=30.1s
+requisicoes=33738 req/s=1122.0 erros=0 (0.00%)
+latencia ms: p50=84.8 p95=116.5 p99=135.4 max=164.1
+consistencia: patch_200=33738 eventos_no_stats=33738 atraso_ate_alcancar=32.2s
+### client=loadgen-syncoff books=20 vus=100 rep=3 start=14:54:16
+setup ok: loadtest-1796309656668066859@teste.local com 20 livros
+cenario=progress vus=100 duracao=30.1s
+requisicoes=33278 req/s=1106.6 erros=0 (0.00%)
+latencia ms: p50=84.6 p95=120.8 p99=147.8 max=257.9
+consistencia: patch_200=33278 eventos_no_stats=33278 atraso_ate_alcancar=30.8s
+### client=loadgen-syncoff books=20 vus=200 rep=1 start=14:55:22
+setup ok: loadtest-1796309722649072987@teste.local com 20 livros
+cenario=progress vus=200 duracao=30.1s
+requisicoes=33860 req/s=1123.4 erros=0 (0.00%)
+latencia ms: p50=168.8 p95=223.0 p99=253.4 max=295.4
+consistencia: patch_200=33860 eventos_no_stats=33860 atraso_ate_alcancar=31.9s
+### client=loadgen-syncoff books=20 vus=200 rep=2 start=14:56:29
+setup ok: loadtest-1796309789897377163@teste.local com 20 livros
+cenario=progress vus=200 duracao=30.2s
+requisicoes=33158 req/s=1098.5 erros=0 (0.00%)
+latencia ms: p50=171.9 p95=221.8 p99=262.1 max=340.4
+consistencia: patch_200=33158 eventos_no_stats=33158 atraso_ate_alcancar=29.9s
+### client=loadgen-syncoff books=20 vus=200 rep=3 start=14:57:35
+setup ok: loadtest-1796309855131979840@teste.local com 20 livros
+cenario=progress vus=200 duracao=30.1s
+requisicoes=33930 req/s=1125.6 erros=0 (0.00%)
+latencia ms: p50=168.1 p95=219.1 p99=267.3 max=343.8
+consistencia: patch_200=33930 eventos_no_stats=33930 atraso_ate_alcancar=31.6s
+### client=loadgen-syncoff books=1 vus=1 rep=1 start=14:58:42
+setup ok: loadtest-1796309922014126792@teste.local com 20 livros
+cenario=progress vus=1 duracao=30.0s
+requisicoes=14950 req/s=498.3 erros=0 (0.00%)
+latencia ms: p50=1.9 p95=2.5 p99=3.3 max=7.8
+consistencia: patch_200=14950 eventos_no_stats=14950 atraso_ate_alcancar=0.0s
+### client=loadgen-syncoff books=1 vus=1 rep=2 start=14:59:17
+setup ok: loadtest-1796309957194018970@teste.local com 20 livros
+cenario=progress vus=1 duracao=30.0s
+requisicoes=12399 req/s=413.3 erros=0 (0.00%)
+latencia ms: p50=1.9 p95=3.9 p99=5.1 max=8.8
+consistencia: patch_200=12399 eventos_no_stats=12399 atraso_ate_alcancar=0.0s
+### client=loadgen-syncoff books=1 vus=1 rep=3 start=14:59:52
+setup ok: loadtest-1796309992374604314@teste.local com 20 livros
+cenario=progress vus=1 duracao=30.0s
+requisicoes=15400 req/s=513.3 erros=0 (0.00%)
+latencia ms: p50=1.9 p95=2.4 p99=3.3 max=6.5
+consistencia: patch_200=15400 eventos_no_stats=15400 atraso_ate_alcancar=0.7s
+### client=loadgen-syncoff books=1 vus=10 rep=1 start=15:00:28
+setup ok: loadtest-1796310028262997821@teste.local com 20 livros
+cenario=progress vus=10 duracao=30.0s
+requisicoes=21130 req/s=704.0 erros=0 (0.00%)
+latencia ms: p50=11.3 p95=27.5 p99=38.1 max=83.6
+consistencia: patch_200=21130 eventos_no_stats=21130 atraso_ate_alcancar=9.5s
+### client=loadgen-syncoff books=1 vus=10 rep=2 start=15:01:12
+setup ok: loadtest-1796310072912166296@teste.local com 20 livros
+cenario=progress vus=10 duracao=30.0s
+requisicoes=26950 req/s=898.1 erros=0 (0.00%)
+latencia ms: p50=10.4 p95=16.3 p99=21.5 max=51.2
+consistencia: patch_200=26950 eventos_no_stats=26950 atraso_ate_alcancar=18.1s
+### client=loadgen-syncoff books=1 vus=10 rep=3 start=15:02:06
+setup ok: loadtest-1796310126229332809@teste.local com 20 livros
+cenario=progress vus=10 duracao=30.0s
+requisicoes=24123 req/s=803.9 erros=0 (0.00%)
+latencia ms: p50=10.7 p95=22.7 p99=30.9 max=56.8
+consistencia: patch_200=24123 eventos_no_stats=24123 atraso_ate_alcancar=13.1s
+### client=loadgen-syncoff books=1 vus=50 rep=1 start=15:02:54
+setup ok: loadtest-1796310174491777917@teste.local com 20 livros
+cenario=progress vus=50 duracao=30.0s
+requisicoes=23698 req/s=788.7 erros=0 (0.00%)
+latencia ms: p50=54.5 p95=100.9 p99=128.0 max=168.0
+consistencia: patch_200=23698 eventos_no_stats=23698 atraso_ate_alcancar=13.3s
+### client=loadgen-syncoff books=1 vus=50 rep=2 start=15:03:43
+setup ok: loadtest-1796310223020816597@teste.local com 20 livros
+cenario=progress vus=50 duracao=30.0s
+requisicoes=26385 req/s=878.2 erros=0 (0.00%)
+latencia ms: p50=52.5 p95=80.7 p99=101.8 max=151.2
+consistencia: patch_200=26385 eventos_no_stats=26385 atraso_ate_alcancar=18.4s
+### client=loadgen-syncoff books=1 vus=50 rep=3 start=15:04:36
+setup ok: loadtest-1796310276594662138@teste.local com 20 livros
+cenario=progress vus=50 duracao=30.0s
+requisicoes=25952 req/s=863.8 erros=0 (0.00%)
+latencia ms: p50=53.0 p95=86.9 p99=109.5 max=194.3
+consistencia: patch_200=25952 eventos_no_stats=25952 atraso_ate_alcancar=18.2s
+### client=loadgen-syncoff books=1 vus=100 rep=1 start=15:05:29
+setup ok: loadtest-1796310329978465978@teste.local com 20 livros
+cenario=progress vus=100 duracao=30.1s
+requisicoes=25078 req/s=833.5 erros=0 (0.00%)
+latencia ms: p50=108.3 p95=169.2 p99=197.5 max=242.2
+consistencia: patch_200=25078 eventos_no_stats=25078 atraso_ate_alcancar=17.4s
+### client=loadgen-syncoff books=1 vus=100 rep=2 start=15:06:22
+setup ok: loadtest-1796310382658320362@teste.local com 20 livros
+cenario=progress vus=100 duracao=30.1s
+requisicoes=25751 req/s=855.8 erros=0 (0.00%)
+latencia ms: p50=107.4 p95=151.8 p99=182.7 max=284.2
+consistencia: patch_200=25751 eventos_no_stats=25751 atraso_ate_alcancar=17.5s
+### client=loadgen-syncoff books=1 vus=100 rep=3 start=15:07:15
+setup ok: loadtest-1796310435440506128@teste.local com 20 livros
+cenario=progress vus=100 duracao=30.1s
+requisicoes=25514 req/s=847.1 erros=0 (0.00%)
+latencia ms: p50=109.5 p95=150.8 p99=175.4 max=266.2
+consistencia: patch_200=25514 eventos_no_stats=25514 atraso_ate_alcancar=16.1s
+### client=loadgen-syncoff books=1 vus=200 rep=1 start=15:08:06
+setup ok: loadtest-1796310486839482712@teste.local com 20 livros
+cenario=progress vus=200 duracao=30.2s
+requisicoes=25170 req/s=833.3 erros=0 (0.00%)
+latencia ms: p50=217.8 p95=325.3 p99=358.6 max=399.2
+consistencia: patch_200=25170 eventos_no_stats=25170 atraso_ate_alcancar=14.5s
+### client=loadgen-syncoff books=1 vus=200 rep=2 start=15:08:56
+setup ok: loadtest-1796310536655718123@teste.local com 20 livros
+cenario=progress vus=200 duracao=30.2s
+requisicoes=25820 req/s=855.2 erros=0 (0.00%)
+latencia ms: p50=224.4 p95=297.8 p99=333.1 max=384.0
+consistencia: patch_200=25820 eventos_no_stats=25820 atraso_ate_alcancar=18.1s
+### client=loadgen-syncoff books=1 vus=200 rep=3 start=15:09:50
+setup ok: loadtest-1796310590120282489@teste.local com 20 livros
+cenario=progress vus=200 duracao=30.2s
+requisicoes=26870 req/s=889.5 erros=0 (0.00%)
+latencia ms: p50=211.3 p95=279.8 p99=315.9 max=381.9
+consistencia: patch_200=26870 eventos_no_stats=26870 atraso_ate_alcancar=19.5s
+### fim 15:10:44
